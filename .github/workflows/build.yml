@@ -31,13 +31,17 @@ jobs:
           gunzip mihomo.gz
           chmod +x mihomo
 
-      - name: Validate generated YAML
-        run: ./mihomo -t -f dist/clash.yaml -d .
-
-      - name: Commit and push
+      - name: Validate all generated YAML
         run: |
+         for f in dist/*.yaml; do
+          echo "Checking $f"
+         ./mihomo -t -f "$f" -d .
+         done
+
+       - name: Commit and push
+         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dist/clash.yaml
-          git diff --cached --quiet || git commit -m "Update clash config"
+          git add dist/
+          git diff --cached --quiet || git commit -m "Update clash configs"
           git push
