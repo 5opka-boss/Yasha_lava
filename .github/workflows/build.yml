@@ -1,0 +1,43 @@
+name: Build Clash Config
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"   # Запуск каждые 2 часа
+  workflow_dispatch:         # Возможность запустить вручную
+
+permissions:
+  contents: write            # Обязательно для коммита и пуша
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install deps
+        run: pip install pyyaml requests
+
+      - name: Build config
+        run: python scripts/build.py
+
+      - name: Install Mihomo for validation
+        run: |
+          curl -L -o mihomo.gz https://github.com/MetaCubeX/mihomo/releases/latest/download/mihomo-linux-amd64-compatible-v1.19.0.gz
+          gunzip mihomo.gz
+          chmod +x mihomo
+
+      - name: Validate generated YAML
+        run: ./mihomo -t -f dist/clash.yaml -d .
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/clash.yaml
+          git diff --cached --quiet || git commit -m "Update clash config"
+          git push
