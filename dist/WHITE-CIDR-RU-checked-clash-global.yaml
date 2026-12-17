@@ -121,40 +121,52 @@ sniffer:
       - 443
       - 8443
 proxies:
-- name: Igareck Node 001 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+- name: Igareck Node 001 | 🇫🇮 Finland | 🌐 [*CIDR] VK
   type: vless
-  server: slimelk.com
+  server: 37.139.40.128
   port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
   tls: true
-  servername: dearsail.com
+  servername: notes128.gazette.help
   alpn:
   - http/1.1
-  - h2
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 002 | 🇪🇪 Estonia | 🌐 [*CIDR] VK
+  client-fingerprint: android
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: Igareck Node 002 | 🇫🇮 Finland | 🌐 [*CIDR] VK
   type: vless
-  server: sub-edge-12-1g.xrent.cloud
-  port: 11451
-  uuid: e35946c4-dc14-4e65-905a-63f879e4bd04
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
   tls: true
-  servername: passport.yandex.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
-    short-id: f28145401b4f633a
-  network: xhttp
-  xhttp-opts:
-    path: /
-    mode: auto
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
 - name: Igareck Node 003 | 🇫🇮 Finland | 🌐 [*CIDR] VK
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  tls: true
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+- name: Igareck Node 004 | 🇫🇮 Finland | 🌐 [*CIDR] VK
   type: vless
   server: 37.139.40.128
   port: 443
@@ -170,7 +182,7 @@ proxies:
     path: /api/notes/v128-fi
     headers:
       Host: notes128.gazette.help
-- name: Igareck Node 004 | 🇫🇮 Finland | 🌐 [*CIDR] VK
+- name: Igareck Node 005 | 🇫🇮 Finland | 🌐 [*CIDR] VK
   type: vless
   server: 37.139.40.128
   port: 443
@@ -182,21 +194,51 @@ proxies:
   network: ws
   ws-opts:
     path: /api/notes/v128-fi
-- name: Igareck Node 005 | 🇸🇬 Singapore [*CIDR] VK
+- name: Igareck Node 006 | 🇫🇮 Finland [*CIDR] VK
   type: vless
-  server: 89.208.84.48
+  server: 37.139.40.128
   port: 443
-  uuid: 50957a74-9a09-472a-bb65-44a15e25c7e6
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: fi.plenka-archive.com
-  client-fingerprint: safari
-  reality-opts:
-    public-key: sKkcIzk2YYd1POxWpuPoDxYHtkn2cOfj3dpibmG8FFE
-    short-id: d9acffe686dcc63c
-  network: tcp
-- name: Igareck Node 006 | 🇳🇱 The Netherlands [*CIDR] VK
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: Igareck Node 007 | 🇫🇮 Finland [*CIDR] VK
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+- name: Igareck Node 008 | 🇫🇮 Finland [*CIDR] VK
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  tls: true
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: Igareck Node 009 | 🇳🇱 The Netherlands [*CIDR] VK
   type: vless
   server: 185.86.147.204
   port: 14443
@@ -209,7 +251,7 @@ proxies:
     path: /euapws
     headers:
       Host: ras.rtkdvbr.cc
-- name: Igareck Node 007 | 🇺🇸 United States [*CIDR] VK
+- name: Igareck Node 010 | 🇺🇸 United States [*CIDR] VK
   type: vless
   server: 37.139.40.128
   port: 443
@@ -225,7 +267,7 @@ proxies:
     path: /api/notes/v128-de
     headers:
       Host: notes128.gazette.help
-- name: Igareck Node 008 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
+- name: Igareck Node 011 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
   type: vless
   server: 46.243.232.222
   port: 2053
@@ -241,51 +283,6 @@ proxies:
     path: /api/v1/updates
     headers:
       Host: scarletlagoon.com
-- name: Igareck Node 009 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
-  type: vless
-  server: 46.243.232.100
-  port: 2083
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: warmgull.com
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: warmgull.com
-    mode: auto
-- name: Igareck Node 010 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
-  type: vless
-  server: 46.243.232.100
-  port: 2083
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: warmgull.com
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: warmgull.com
-    mode: auto
-- name: Igareck Node 011 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
-  type: vless
-  server: 46.243.232.100
-  port: 2083
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: warmgull.com
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: warmgull.com
-    mode: auto
 - name: Igareck Node 012 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
   type: vless
   server: 46.243.232.100
@@ -294,11 +291,42 @@ proxies:
   udp: true
   tls: true
   servername: warmgull.com
+  alpn:
+  - http/1.1
+  - h2
   client-fingerprint: firefox
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
+    host: warmgull.com
+    mode: auto
 - name: Igareck Node 013 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
+  type: vless
+  server: 46.243.232.100
+  port: 2083
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: warmgull.com
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: warmgull.com
+    mode: auto
+- name: Igareck Node 014 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
+  type: vless
+  server: 46.243.232.100
+  port: 2083
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: warmgull.com
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+- name: Igareck Node 015 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
   type: vless
   server: 46.243.234.230
   port: 2053
@@ -311,7 +339,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: burstwe.net
-- name: Igareck Node 014 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
+- name: Igareck Node 016 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
   type: vless
   server: 46.243.234.230
   port: 2053
@@ -326,7 +354,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: burstwe.net
-- name: Igareck Node 015 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
+- name: Igareck Node 017 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
   type: vless
   server: warmgull.com
   port: 2083
@@ -343,7 +371,7 @@ proxies:
     path: /api/v1/upload
     host: warmgull.com
     mode: auto
-- name: Igareck Node 016 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
+- name: Igareck Node 018 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
   type: vless
   server: warmgull.com
   port: 2083
@@ -357,7 +385,7 @@ proxies:
     path: /api/v1/upload
     host: warmgull.com
     mode: auto
-- name: Igareck Node 017 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 019 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 2053
@@ -372,7 +400,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 018 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 020 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -387,18 +415,6 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 019 | 🇺🇸 United States [*CIDR] VK
-  type: trojan
-  server: 185.86.145.143
-  port: 443
-  password: 4Nbq9qthcWnecVf-cxLsEbjt7vQ7Qy
-  udp: true
-  sni: node229.overgroup.cloud
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  network: tcp
 proxy-groups:
 - name: Igareck Auto Select (Автоподключение)
   type: url-test
