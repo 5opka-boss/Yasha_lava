@@ -133,26 +133,7 @@ proxies:
     public-key: 1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo
     short-id: '77'
   network: xhttp
-  xhttp-opts:
-    path: /
-    host: yandex.ru
-    mode: auto
 - name: Igareck Node 002 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
-  type: vless
-  server: 85.208.69.43
-  port: 33055
-  uuid: ce8faf30-b1d6-4a53-95a0-8520dc609db3
-  udp: true
-  tls: true
-  servername: yandex.ru
-  reality-opts:
-    public-key: 1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo
-    short-id: '77'
-  network: xhttp
-  xhttp-opts:
-    path: /
-    mode: auto
-- name: Igareck Node 003 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
   type: vless
   server: 85.208.69.43
   port: 33055
@@ -169,24 +150,7 @@ proxies:
     path: /
     host: 85.208.69.43
     mode: auto
-- name: Igareck Node 004 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
-  type: vless
-  server: 85.208.69.43
-  port: 33055
-  uuid: ce8faf30-b1d6-4a53-95a0-8520dc609db3
-  udp: true
-  tls: true
-  servername: yandex.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo
-    short-id: '77'
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray
-    mode: auto
-- name: Igareck Node 005 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
+- name: Igareck Node 003 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
   type: vless
   server: 85.208.69.43
   port: 33055
@@ -203,7 +167,7 @@ proxies:
     path: /
     host: yandex.ru
     mode: auto
-- name: Igareck Node 006 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
+- name: Igareck Node 004 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
   type: vless
   server: 85.208.69.43
   port: 33055
@@ -219,7 +183,7 @@ proxies:
   xhttp-opts:
     path: /
     mode: auto
-- name: Igareck Node 007 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
+- name: Igareck Node 005 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
   type: vless
   server: 85.208.69.43
   port: 33055
