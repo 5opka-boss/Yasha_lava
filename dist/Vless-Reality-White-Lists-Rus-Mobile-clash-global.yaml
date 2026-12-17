@@ -123,48 +123,23 @@ sniffer:
 proxies:
 - name: Igareck Node 001 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
   type: vless
-  server: 104.171.135.229
-  port: 443
-  uuid: 06ec3898-f952-52a5-8547-51ae1e6f0a62
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: absolute-disaster.org
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
-  network: tcp
-  skip-cert-verify: true
-- name: Igareck Node 002 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  servername: xsru2.freeddns.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /wsru
-- name: Igareck Node 003 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
-  type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 443
+  server: r7.pythonmakemigreat.wiki
+  port: 8443
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   udp: true
   tls: true
   servername: cdn.study.golangwikito.cfd
-  client-fingerprint: firefox
+  client-fingerprint: android
   reality-opts:
     public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
   network: xhttp
   xhttp-opts:
     path: /
     mode: packet-up
-- name: Igareck Node 004 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
+- name: Igareck Node 002 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
   type: vless
-  server: r8.pythonmakemigreat.wiki
+  server: r7.pythonmakemigreat.wiki
   port: 8443
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   udp: true
@@ -173,44 +148,200 @@ proxies:
   client-fingerprint: chrome
   reality-opts:
     public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: packet-up
+- name: Igareck Node 003 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
+  type: vless
+  server: r7.pythonmakemigreat.wiki
+  port: 8443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  udp: true
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+  client-fingerprint: edge
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: packet-up
+- name: Igareck Node 004 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
+  type: vless
+  server: r7.pythonmakemigreat.wiki
+  port: 8443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  udp: true
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+  client-fingerprint: ios
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
   network: xhttp
   xhttp-opts:
     path: /
     mode: packet-up
 - name: Igareck Node 005 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
   type: vless
-  server: 104.171.135.229
-  port: 443
-  uuid: Fluffy_VPN-Oth8rOq3
+  server: r7.pythonmakemigreat.wiki
+  port: 8443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: absolute-disaster.org
-  client-fingerprint: firefox
+  servername: cdn.study.golangwikito.cfd
+  client-fingerprint: random
   reality-opts:
-    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
-  network: tcp
-  skip-cert-verify: true
-- name: Igareck Node 006 | 🇧🇬 Bulgaria | 🌐 [*CIDR] CDN
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: packet-up
+- name: Igareck Node 006 | 🇧🇬 Bulgaria | [*CIDR] VK
   type: vless
-  server: 46.243.232.100
-  port: 2096
+  server: 185.86.145.118
+  port: 443
   uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
   tls: true
-  servername: warmgull.com
-  alpn:
-  - http/1.1
-  - h2
+  servername: dearsail.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 007 | 🇧🇬 Bulgaria | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: edge
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 008 | 🇧🇬 Bulgaria | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
   client-fingerprint: firefox
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
-    host: warmgull.com
+    host: dearsail.com
     mode: auto
-- name: Igareck Node 007 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+- name: Igareck Node 009 | 🇧🇬 Bulgaria | [*CIDR] VK
   type: vless
-  server: slimelk.com
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 010 | 🇧🇬 Bulgaria | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: safari
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 011 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 012 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 013 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 014 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: qq
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 015 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
   port: 443
   uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
@@ -225,163 +356,77 @@ proxies:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 008 | 🇧🇬 Bulgaria [*CIDR] CDN
+- name: Igareck Node 016 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
   type: vless
-  server: 46.243.232.100
-  port: 2096
+  server: slimelk.com
+  port: 443
   uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
   tls: true
-  servername: warmgull.com
-  alpn:
-  - http/1.1
-  - h2
+  servername: dearsail.com
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 017 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: slimelk.com
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
   client-fingerprint: edge
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
-    host: warmgull.com
+    host: dearsail.com
     mode: auto
-- name: Igareck Node 009 | 🇨🇿 Czechia [*CIDR]
+- name: Igareck Node 018 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
   type: vless
-  server: 189.74.118.8
+  server: slimelk.com
   port: 443
-  uuid: 7d1f6c9e-236d-487d-861f-d0cbbad102b8
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
   tls: true
-  servername: bohemiarelay.top
-  alpn:
-  - h2
+  servername: dearsail.com
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: Igareck Node 010 | 🇨🇿 Czechia [*CIDR]
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 019 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
   type: vless
-  server: 189.74.118.8
+  server: slimelk.com
   port: 443
-  uuid: 7d1f6c9e-236d-487d-861f-d0cbbad102b8
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
   tls: true
-  servername: bohemiarelay.top
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: Igareck Node 011 | 🇨🇿 Czechia [*CIDR]
-  type: vless
-  server: 189.74.118.8
-  port: 443
-  uuid: be54f849-d393-45c5-beaf-1da20e88ab54
-  udp: true
-  tls: true
-  servername: bohemiarelay.top
-  alpn:
-  - h2
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: Igareck Node 012 | 🇨🇿 Czechia [*CIDR]
-  type: vless
-  server: 189.74.118.8
-  port: 443
-  uuid: be54f849-d393-45c5-beaf-1da20e88ab54
-  udp: true
-  tls: true
-  servername: bohemiarelay.top
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: Igareck Node 013 | 🇫🇮 Finland | 🌐 [*CIDR] VK
-  type: vless
-  server: 37.139.40.128
-  port: 443
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
-  udp: true
-  tls: true
-  servername: notes128.gazette.help
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /api/notes/v128-fi
-- name: Igareck Node 014 | 🇫🇮 Finland | 🌐 [*CIDR] VK
-  type: vless
-  server: 37.139.40.128
-  port: 443
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
-  udp: true
-  tls: true
-  servername: notes128.gazette.help
-  alpn:
-  - http/1.1
+  servername: dearsail.com
   client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /api/notes/v128-fi
-- name: Igareck Node 015 | 🇫🇮 Finland | 🌐 [*CIDR] VK
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 020 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
   type: vless
-  server: 37.139.40.128
+  server: slimelk.com
   port: 443
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
   tls: true
-  servername: notes128.gazette.help
-  alpn:
-  - http/1.1
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /api/notes/v128-fi
-    headers:
-      Host: notes128.gazette.help
-- name: Igareck Node 016 | 🇫🇮 Finland | 🌐 [*CIDR] VK
-  type: vless
-  server: 37.139.40.128
-  port: 443
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
-  udp: true
-  tls: true
-  servername: notes128.gazette.help
+  servername: dearsail.com
   client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /api/notes/v128-fi
-- name: Igareck Node 017 | 🇫🇮 Finland | 🌐 [*CIDR] VK
-  type: vless
-  server: 37.139.40.128
-  port: 443
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
-  udp: true
-  tls: true
-  servername: notes128.gazette.help
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/notes/v128-fi
-    headers:
-      Host: notes128.gazette.help
-- name: Igareck Node 018 | 🇫🇮 Finland | 🌐 [*CIDR] VK
-  type: vless
-  server: 37.139.40.128
-  port: 443
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
-  udp: true
-  tls: true
-  servername: notes128.gazette.help
-  alpn:
-  - http/1.1
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /api/notes/v128-fi
-    headers:
-      Host: notes128.gazette.help
-- name: Igareck Node 019 | 🇫🇮 Finland [*CIDR] VK
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 021 | 🇫🇮 Finland | [*CIDR] VK
   type: vless
   server: 37.139.40.128
   port: 443
@@ -397,7 +442,7 @@ proxies:
     path: /api/notes/v128-fi
     headers:
       Host: notes128.gazette.help
-- name: Igareck Node 020 | 🇫🇮 Finland [*CIDR] VK
+- name: Igareck Node 022 | 🇫🇮 Finland | [*CIDR] VK
   type: vless
   server: 37.139.40.128
   port: 443
@@ -413,7 +458,7 @@ proxies:
     path: /api/notes/v128-fi
     headers:
       Host: notes128.gazette.help
-- name: Igareck Node 021 | 🇫🇮 Finland [*CIDR] VK
+- name: Igareck Node 023 | 🇫🇮 Finland | [*CIDR] VK
   type: vless
   server: 37.139.40.128
   port: 443
@@ -427,7 +472,9 @@ proxies:
   network: ws
   ws-opts:
     path: /api/notes/v128-fi
-- name: Igareck Node 022 | 🇫🇮 Finland [*CIDR] VK
+    headers:
+      Host: notes128.gazette.help
+- name: Igareck Node 024 | 🇫🇮 Finland | [*CIDR] VK
   type: vless
   server: 37.139.40.128
   port: 443
@@ -443,215 +490,233 @@ proxies:
     path: /api/notes/v128-fi
     headers:
       Host: notes128.gazette.help
-- name: Igareck Node 023 | 🇫🇷 France [*CIDR]
+- name: Igareck Node 025 | 🇫🇮 Finland | [*CIDR] VK
   type: vless
-  server: 188.225.27.89
+  server: 37.139.40.128
   port: 443
-  uuid: f13e6c02-b466-4ff5-a374-b10fd906236d
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: spot.dataconflux.org
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: tSpTkVBbCXfcjIFFiL6Vty7DeCagNJVDoc0oybw1rGw
-    short-id: 02c3c84909d66ef9
-  network: tcp
-- name: Igareck Node 024 | 🇫🇷 France [*CIDR]
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: Igareck Node 026 | 🇫🇮 Finland | 🌐 [*CIDR] VK
   type: vless
-  server: 188.225.27.89
+  server: 37.139.40.128
   port: 443
-  uuid: f13e6c02-b466-4ff5-a374-b10fd906236d
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: spot.dataconflux.org
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
   client-fingerprint: qq
-  reality-opts:
-    public-key: tSpTkVBbCXfcjIFFiL6Vty7DeCagNJVDoc0oybw1rGw
-    short-id: 02c3c84909d66ef9
-  network: tcp
-- name: Igareck Node 025 | 🇩🇪 Germany [*CIDR]
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+- name: Igareck Node 027 | 🇫🇮 Finland | 🌐 | [*CIDR] VK
   type: vless
-  server: 189.74.106.57
+  server: 37.139.40.128
   port: 443
-  uuid: 7d1f6c9e-236d-487d-861f-d0cbbad102b8
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: api.kieselgarten.top
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 026 | 🇩🇪 Germany | 🌐 [*CIDR]
-  type: vless
-  server: 45.8.146.172
-  port: 443
-  uuid: 75c597e2-f34e-41b0-acf9-5b6bc05f7ec7
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.logitech.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg
-    short-id: f78bf48629ccc913
-  network: tcp
-- name: Igareck Node 027 | 🇩🇪 Germany | 🌐 [*CIDR]
-  type: vless
-  server: 45.8.146.172
-  port: 443
-  uuid: 75c597e2-f34e-41b0-acf9-5b6bc05f7ec7
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.logitech.com
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
   client-fingerprint: chrome
-  reality-opts:
-    public-key: RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg
-    short-id: f78bf48629ccc913
-  network: tcp
-- name: Igareck Node 028 | 🇩🇪 Germany | 🌐 [*CIDR]
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+- name: Igareck Node 028 | 🇫🇮 Finland | 🌐 | [*CIDR] VK
   type: vless
-  server: 45.8.146.172
+  server: 37.139.40.128
   port: 443
-  uuid: 75c597e2-f34e-41b0-acf9-5b6bc05f7ec7
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: www.logitech.com
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+- name: Igareck Node 029 | 🇫🇮 Finland | 🌐 | [*CIDR] VK
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  tls: true
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+- name: Igareck Node 030 | 🇫🇮 Finland | 🌐 | [*CIDR] VK
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  tls: true
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+- name: Igareck Node 031 | 🇩🇪 Germany | [*CIDR] VK
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: e598c27d-3a29-4e29-83bb-58f0feb7a0c1
+  udp: true
+  tls: true
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  client-fingerprint: android
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-de
+    headers:
+      Host: notes128.gazette.help
+- name: Igareck Node 032 | 🇩🇪 Germany | [*CIDR] VK
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: e598c27d-3a29-4e29-83bb-58f0feb7a0c1
+  udp: true
+  tls: true
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-de
+    headers:
+      Host: notes128.gazette.help
+- name: Igareck Node 033 | 🇩🇪 Germany | [*CIDR] VK
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: e598c27d-3a29-4e29-83bb-58f0feb7a0c1
+  udp: true
+  tls: true
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-de
+    headers:
+      Host: notes128.gazette.help
+- name: Igareck Node 034 | 🇩🇪 Germany | [*CIDR] VK
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: e598c27d-3a29-4e29-83bb-58f0feb7a0c1
+  udp: true
+  tls: true
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
   client-fingerprint: firefox
-  reality-opts:
-    public-key: RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg
-    short-id: f78bf48629ccc913
-  network: tcp
-- name: Igareck Node 029 | 🇮🇪 Ireland [*CIDR]
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-de
+    headers:
+      Host: notes128.gazette.help
+- name: Igareck Node 035 | 🇩🇪 Germany | [*CIDR] VK
   type: vless
-  server: russia-tcp.h1.vpnprime.ru
+  server: 37.139.40.128
   port: 443
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  uuid: e598c27d-3a29-4e29-83bb-58f0feb7a0c1
   udp: true
   tls: true
-  servername: 90ac46t.msk1.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-    short-id: ec25ece1e3a2ca63
-  network: tcp
-- name: Igareck Node 030 | 🇮🇪 Ireland [*CIDR]
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-de
+    headers:
+      Host: notes128.gazette.help
+- name: Igareck Node 036 | 🇳🇴 Norway [*CIDR]
   type: vless
-  server: russia-tcp.h1.vpnprime.ru
-  port: 443
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
   udp: true
   tls: true
-  servername: 90ac46t.msk1.safetunn.shop
+  servername: dl.google.com
   client-fingerprint: edge
   reality-opts:
-    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-    short-id: ec25ece1e3a2ca63
-  network: tcp
-- name: Igareck Node 031 | 🇯🇵 Japan [*CIDR]
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: Igareck Node 037 | 🇳🇴 Norway [*CIDR]
   type: vless
-  server: 188.120.225.85
-  port: 41448
-  uuid: 3f65c8c2-43e1-4552-89f1-912fa683ad41
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: www.booking.com
-  client-fingerprint: qq
-  reality-opts:
-    public-key: EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I
-    short-id: 09f696119a54ea3c
-  network: tcp
-- name: Igareck Node 032 | 🇯🇵 Japan [*CIDR]
-  type: vless
-  server: 188.120.225.85
-  port: 41448
-  uuid: 3f65c8c2-43e1-4552-89f1-912fa683ad41
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.booking.com
+  servername: dl.google.com
   client-fingerprint: firefox
   reality-opts:
-    public-key: EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I
-    short-id: 09f696119a54ea3c
-  network: tcp
-- name: Igareck Node 033 | 🇱🇻 Latvia | 🌐 [*CIDR]
-  type: vless
-  server: 194.55.245.93
-  port: 443
-  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: lv-forward-test.chick-chirik.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI
-    short-id: 14cb261561314187
-  network: tcp
-- name: Igareck Node 034 | 🇱🇻 Latvia | 🌐 [*CIDR]
-  type: vless
-  server: lve.chick-chirik.com
-  port: 443
-  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: lv-forward-test.chick-chirik.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI
-    short-id: 14cb261561314187
-  network: tcp
-- name: Igareck Node 035 | 🇱🇾 Libya [*CIDR]
-  type: vless
-  server: 83.171.241.164
-  port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
-  network: tcp
-- name: Igareck Node 036 | 🇱🇹 Lithuania | 🌐 [*CIDR]
-  type: vless
-  server: 157.22.192.234
-  port: 443
-  uuid: d96d4e3a-a2ff-4f63-979e-632b79d16fcb
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.lamoda.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg
-    short-id: 14b06766e0c1d3b2
-  network: tcp
-- name: Igareck Node 037 | 🇱🇹 Lithuania | 🌐 [*CIDR]
-  type: vless
-  server: 157.22.192.234
-  port: 443
-  uuid: d96d4e3a-a2ff-4f63-979e-632b79d16fcb
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.lamoda.ru
-  client-fingerprint: edge
-  reality-opts:
-    public-key: 0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg
-    short-id: 14b06766e0c1d3b2
-  network: tcp
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
 - name: Igareck Node 038 | 🇳🇴 Norway [*CIDR]
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: ios
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: Igareck Node 039 | 🇳🇴 Norway | [*CIDR]
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: android
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: Igareck Node 040 | 🇳🇴 Norway | [*CIDR]
   type: vless
   server: 176.108.243.97
   port: 9881
@@ -666,161 +731,48 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-tunnel
-- name: Igareck Node 039 | 🇵🇱 Poland [*CIDR]
+- name: Igareck Node 041 | 🇳🇱 The Netherlands [*CIDR]
   type: vless
-  server: 189.74.116.69
+  server: ru-nltw1.wemakecode.ru
   port: 443
-  uuid: 7d1f6c9e-236d-487d-861f-d0cbbad102b8
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: vistulalink.top
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 040 | 🇵🇱 Poland [*CIDR]
-  type: vless
-  server: 189.74.116.69
-  port: 443
-  uuid: be54f849-d393-45c5-beaf-1da20e88ab54
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: vistulalink.top
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 041 | 🇸🇪 Sweden [*CIDR]
-  type: vless
-  server: 45.131.41.209
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: park-notes.online
-  client-fingerprint: ios
-  reality-opts:
-    public-key: 0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE
-    short-id: 468c24cd9125cb78
-  network: tcp
-- name: Igareck Node 042 | 🇸🇪 Sweden [*CIDR]
-  type: vless
-  server: 45.131.41.209
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: park-notes.online
-  client-fingerprint: safari
-  reality-opts:
-    public-key: 0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE
-    short-id: 468c24cd9125cb78
-  network: tcp
-- name: Igareck Node 043 | 🇸🇪 Sweden [*CIDR]
-  type: vless
-  server: 45.131.41.209
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: park-notes.online
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE
-    short-id: 468c24cd9125cb78
-  network: tcp
-- name: Igareck Node 044 | 🇸🇪 Sweden [*CIDR]
-  type: vless
-  server: 45.131.41.209
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: park-notes.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE
-    short-id: 468c24cd9125cb78
-  network: tcp
-- name: Igareck Node 045 | 🇸🇪 Sweden [*CIDR]
-  type: vless
-  server: 45.66.15.135
-  port: 7443
-  uuid: e73509dc-32b0-4832-b1d8-790932ac1a74
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
   tls: true
-  servername: cold-brew.orkhan-d.dev
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: E_M3a0BhlKcAkLanrBYVjNn0sb8O1VpgX8GWh6640gg
-    short-id: 7e096c02335e3d2e
+  servername: ru-nltw1.wemakecode.ru
+  client-fingerprint: edge
   network: xhttp
   xhttp-opts:
-    path: /
-    host: 45.66.15.135
-    mode: stream-one
-- name: Igareck Node 046 | 🇳🇱 The Netherlands [*CIDR]
+    path: /api/v2/nl-xhttp/
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+- name: Igareck Node 042 | 🇳🇱 The Netherlands [*CIDR]
   type: vless
-  server: 104.171.135.229
+  server: ru-nltw1.wemakecode.ru
   port: 443
-  uuid: 06ec3898-f952-52a5-8547-51ae1e6f0a62
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: absolute-disaster.org
-  client-fingerprint: ios
-  reality-opts:
-    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
-  network: tcp
-- name: Igareck Node 047 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 5.159.100.72
-  port: 443
-  uuid: 4eb272fa-13fd-440f-b54f-0fafc943fe98
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: max.ru
-  client-fingerprint: qq
-  reality-opts:
-    public-key: O-oEiieE_Z7fSNewNltgWb4AaedIJCWzgPB6Q9zz8CY
-    short-id: 04e5a3a5646a8414
-  network: tcp
-- name: Igareck Node 048 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 189.74.114.88
-  port: 443
-  uuid: 7d1f6c9e-236d-487d-861f-d0cbbad102b8
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
   tls: true
-  servername: deltafiberline.top
-  alpn:
-  - h2
+  servername: ru-nltw1.wemakecode.ru
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 049 | 🇳🇱 The Netherlands [*CIDR]
+  network: xhttp
+  xhttp-opts:
+    path: /api/v2/nl-xhttp/
+    mode: auto
+- name: Igareck Node 043 | 🇳🇱 The Netherlands | [*CIDR]
   type: vless
-  server: 189.74.114.88
+  server: ru-nltw1.wemakecode.ru
   port: 443
-  uuid: 7d1f6c9e-236d-487d-861f-d0cbbad102b8
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
   tls: true
-  servername: deltafiberline.top
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 050 | 🇳🇱 The Netherlands [*CIDR]
+  servername: ru-nltw1.wemakecode.ru
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/v2/nl-xhttp/
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+- name: Igareck Node 044 | 🇳🇱 The Netherlands | [*CIDR]
   type: vless
   server: ru-nltw1.wemakecode.ru
   port: 443
@@ -834,749 +786,87 @@ proxies:
     path: /api/v2/nl-xhttp/
     host: ru-nltw1.wemakecode.ru
     mode: auto
-- name: Igareck Node 051 | 🇳🇱 The Netherlands [*CIDR]
+- name: Igareck Node 045 | 🇳🇱 The Netherlands | [*CIDR]
   type: vless
-  server: 189.74.114.111
+  server: ru-nltw1.wemakecode.ru
   port: 443
-  uuid: be54f849-d393-45c5-beaf-1da20e88ab54
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
   tls: true
-  servername: deltafiberline.top
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 052 | 🇳🇱 The Netherlands [*CIDR]
+  servername: ru-nltw1.wemakecode.ru
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: /api/v2/nl-xhttp/
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+- name: Igareck Node 046 | 🇳🇱 The Netherlands | [*CIDR]
   type: vless
-  server: 189.74.114.88
+  server: ru-nltw1.wemakecode.ru
   port: 443
-  uuid: be54f849-d393-45c5-beaf-1da20e88ab54
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
   tls: true
-  servername: deltafiberline.top
-  alpn:
-  - h2
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 053 | 🇳🇱 The Netherlands [*CIDR]
+  servername: ru-nltw1.wemakecode.ru
+  client-fingerprint: safari
+  network: xhttp
+  xhttp-opts:
+    path: /api/v2/nl-xhttp/
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+- name: Igareck Node 047 | 🇳🇱 The Netherlands | [*CIDR]
   type: vless
-  server: 189.74.114.88
+  server: ru-nltw1.wemakecode.ru
   port: 443
-  uuid: be54f849-d393-45c5-beaf-1da20e88ab54
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
   tls: true
-  servername: deltafiberline.top
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 054 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: sadydoma.top
-  port: 443
-  uuid: f01d4952-4931-4a6c-9f69-7a61e752efc8
-  udp: true
-  tls: true
-  servername: sadydoma.top
-  alpn:
-  - http/1.1
+  servername: ru-nltw1.wemakecode.ru
   client-fingerprint: android
-  network: ws
-  ws-opts:
-    path: /ws-602695121070de1527fbc815
-- name: Igareck Node 055 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: sadydoma.top
-  port: 443
-  uuid: f01d4952-4931-4a6c-9f69-7a61e752efc8
-  udp: true
-  tls: true
-  servername: sadydoma.top
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /ws-602695121070de1527fbc815
-- name: Igareck Node 056 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 138.16.185.27
-  port: 443
-  uuid: Fluffy_VPN-31IiMnqX
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ya.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
-  network: tcp
-- name: Igareck Node 057 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 138.16.185.27
-  port: 443
-  uuid: Fluffy_VPN-31IiMnqX
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ya.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
-  network: tcp
-- name: Igareck Node 058 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 138.16.185.27
-  port: 443
-  uuid: Fluffy_VPN-31IiMnqX
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ya.ru
-  client-fingerprint: qq
-  reality-opts:
-    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
-  network: tcp
-- name: Igareck Node 059 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 138.16.185.27
-  port: 443
-  uuid: Fluffy_VPN-31IiMnqX
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ya.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
-  network: tcp
-- name: Igareck Node 060 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 138.16.185.27
-  port: 443
-  uuid: Fluffy_VPN-31IiMnqX
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ya.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
-  network: tcp
-- name: Igareck Node 061 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 138.16.160.132
-  port: 443
-  uuid: Fluffy_VPN-IrUwcGXw
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ya.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
-  network: tcp
-- name: Igareck Node 062 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 138.16.160.132
-  port: 443
-  uuid: Fluffy_VPN-IrUwcGXw
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ya.ru
-  client-fingerprint: qq
-  reality-opts:
-    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
-  network: tcp
-- name: Igareck Node 063 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 138.16.160.132
-  port: 443
-  uuid: Fluffy_VPN-IrUwcGXw
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ya.ru
-  client-fingerprint: safari
-  reality-opts:
-    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
-  network: tcp
-- name: Igareck Node 064 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 138.16.160.132
-  port: 443
-  uuid: Fluffy_VPN-IrUwcGXw
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ya.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
-  network: tcp
-- name: Igareck Node 065 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 138.16.160.132
-  port: 443
-  uuid: Fluffy_VPN-IrUwcGXw
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ya.ru
-  client-fingerprint: ios
-  reality-opts:
-    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
-  network: tcp
-- name: Igareck Node 066 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 104.171.135.229
-  port: 443
-  uuid: Fluffy_VPN-Oth8rOq3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: absolute-disaster.org
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
-  network: tcp
-  skip-cert-verify: true
-- name: Igareck Node 067 | 🇳🇱 The Netherlands | 🌐 [*CIDR]
-  type: vless
-  server: 91.132.190.191
-  port: 443
-  uuid: 86fc90d5-67de-46cb-b1b9-c98067c80df9
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.wildberries.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs
-    short-id: 793396d68d218397
-  network: tcp
-- name: Igareck Node 068 | 🇳🇱 The Netherlands | 🌐 [*CIDR]
-  type: vless
-  server: 91.132.190.191
-  port: 443
-  uuid: 86fc90d5-67de-46cb-b1b9-c98067c80df9
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.wildberries.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs
-    short-id: 793396d68d218397
-  network: tcp
-- name: Igareck Node 069 | 🇳🇱 The Netherlands | 🌐 [*CIDR]
-  type: vless
-  server: 66.90.96.18
-  port: 443
-  uuid: 9b772471-d630-4660-bfa7-a72b7384aa40
-  udp: true
-  tls: true
-  servername: 9b772471.ferrin.uk
-  alpn:
-  - h2
-  client-fingerprint: safari
   network: xhttp
   xhttp-opts:
-    path: /
+    path: /api/v2/nl-xhttp/
     mode: auto
-- name: Igareck Node 070 | 🇳🇱 The Netherlands | 🌐 [*CIDR]
+- name: Igareck Node 048 | 🇳🇱 The Netherlands | [*CIDR]
   type: vless
-  server: 66.90.96.18
+  server: ru-nltw1.wemakecode.ru
   port: 443
-  uuid: 9b772471-d630-4660-bfa7-a72b7384aa40
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
   tls: true
-  servername: 9b772471.ferrin.uk
-  alpn:
-  - h2
-  client-fingerprint: firefox
+  servername: ru-nltw1.wemakecode.ru
+  client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /
+    path: /api/v2/nl-xhttp/
     mode: auto
-- name: Igareck Node 071 | 🇬🇧 United Kingdom [*CIDR]
+- name: Igareck Node 049 | 🇳🇱 The Netherlands | [*CIDR]
   type: vless
-  server: 139.100.213.138
-  port: 14443
-  uuid: 8fa24e05-b703-4c42-b521-b7bddbacd476
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 139.100.213.138
-  client-fingerprint: edge
-  reality-opts:
-    public-key: A7jp09RzW0qdxfqH-lZmibA6WZRseImQ8tqwuRix2B4
-    short-id: e2d87e9815c5a3cf
-  network: tcp
-- name: Igareck Node 072 | 🇺🇸 United States [*CIDR]
-  type: vless
-  server: 157.22.192.233
+  server: ru-nltw1.wemakecode.ru
   port: 443
-  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.wildberries.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
-    short-id: 843f1527bf032568
-  network: tcp
-- name: Igareck Node 073 | 🇺🇸 United States [*CIDR]
-  type: vless
-  server: 157.22.192.233
-  port: 443
-  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.wildberries.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
-    short-id: 843f1527bf032568
-  network: tcp
-- name: Igareck Node 074 | 🇺🇸 United States [*CIDR]
-  type: vless
-  server: 157.22.192.233
-  port: 443
-  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.wildberries.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
-    short-id: 843f1527bf032568
-  network: tcp
-- name: Igareck Node 075 | 🇺🇸 United States [*CIDR]
-  type: vless
-  server: 45.128.131.13
-  port: 443
-  uuid: 7d1f6c9e-236d-487d-861f-d0cbbad102b8
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: potomacline.top
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 076 | 🇺🇸 United States [*CIDR]
-  type: vless
-  server: 212.109.218.189
-  port: 443
-  uuid: 83c44052-7b61-4b4e-8e23-7f7e27c6ce16
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.lenovo.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE
-    short-id: 0c203e78519eb899
-  network: tcp
-- name: Igareck Node 077 | 🇺🇸 United States [*CIDR]
-  type: vless
-  server: 212.109.218.189
-  port: 443
-  uuid: 83c44052-7b61-4b4e-8e23-7f7e27c6ce16
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.lenovo.com
-  client-fingerprint: safari
-  reality-opts:
-    public-key: HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE
-    short-id: 0c203e78519eb899
-  network: tcp
-- name: Igareck Node 078 | 🇺🇸 United States [*CIDR]
-  type: vless
-  server: 45.128.131.13
-  port: 443
-  uuid: be54f849-d393-45c5-beaf-1da20e88ab54
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: potomacline.top
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 079 | 🇺🇸 United States [*CIDR]
-  type: vless
-  server: de.voskvpn.ru
-  port: 443
-  uuid: ea6efc82-613f-4ca2-aa7e-80cd5b6c69e2
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
   tls: true
-  servername: max.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: ObXkNEWyQSgppiNVxCKrFV6_8o08BdhA0j5lZZ2jAC4
-    short-id: e586ab4cb26fd3ab
-  network: grpc
-  grpc-opts:
-    grpc-service-name: vosk-grpc
-- name: Igareck Node 080 | 🇺🇸 United States | 🌐 [*CIDR]
-  type: vless
-  server: 80.85.155.172
-  port: 41449
-  uuid: 3f65c8c2-43e1-4552-89f1-912fa683ad41
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.booking.com
-  client-fingerprint: edge
-  reality-opts:
-    public-key: EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I
-    short-id: e5f60718293a4b5c
-  network: tcp
-- name: Igareck Node 081 | 🇺🇸 United States | 🌐 [*CIDR]
-  type: vless
-  server: 80.85.155.172
-  port: 41449
-  uuid: 3f65c8c2-43e1-4552-89f1-912fa683ad41
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.booking.com
+  servername: ru-nltw1.wemakecode.ru
   client-fingerprint: ios
-  reality-opts:
-    public-key: EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I
-    short-id: e5f60718293a4b5c
-  network: tcp
-- name: Igareck Node 082 | 🇺🇸 United States | 🌐 [*CIDR]
-  type: vless
-  server: 80.85.155.172
-  port: 41449
-  uuid: 3f65c8c2-43e1-4552-89f1-912fa683ad41
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.booking.com
-  client-fingerprint: qq
-  reality-opts:
-    public-key: EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I
-    short-id: e5f60718293a4b5c
-  network: tcp
-- name: Igareck Node 083 | 🌐 Anycast-IP | 🇩🇪 🇫🇷 🇭🇰 [*CIDR]
-  type: vless
-  server: 31.184.215.10
-  port: 443
-  uuid: 02dc2d46-ba7d-47fb-8fa7-4cdf011077ff
-  udp: true
-  tls: true
-  servername: rrr.tuchkaspace.top
-  alpn:
-  - h3
-  client-fingerprint: firefox
   network: xhttp
   xhttp-opts:
-    path: /rrr-transport-d0f6fb818d
-    host: rrr.tuchkaspace.top
-    mode: packet-up
-- name: Igareck Node 084 | 🌐 Anycast-IP | 🇩🇪 🇫🇷 🇭🇰 [*CIDR]
+    path: /api/v2/nl-xhttp/
+    mode: auto
+- name: Igareck Node 050 | 🇳🇱 The Netherlands | [*CIDR]
   type: vless
-  server: rrr.tuchkaspace.top
+  server: ru-nltw1.wemakecode.ru
   port: 443
-  uuid: 02dc2d46-ba7d-47fb-8fa7-4cdf011077ff
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
   tls: true
-  servername: rrr.tuchkaspace.top
-  alpn:
-  - h3
-  client-fingerprint: chrome
+  servername: ru-nltw1.wemakecode.ru
+  client-fingerprint: safari
   network: xhttp
   xhttp-opts:
-    path: /rrr-transport-d0f6fb818d
-    host: rrr.tuchkaspace.top
-    mode: packet-up
-- name: Igareck Node 085 | 🌐 Anycast-IP | 🇫🇮 🇸🇪 [*CIDR]
-  type: vless
-  server: 80.66.79.170
-  port: 14443
-  uuid: faa5dfc2-5a94-43ca-9c76-fb94aeecb5a4
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ru.nepulsed.org
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  network: tcp
-- name: Igareck Node 086 | 🌐 Anycast-IP | 🇫🇮 🇸🇪 [*CIDR]
-  type: vless
-  server: 80.66.79.170
-  port: 14443
-  uuid: faa5dfc2-5a94-43ca-9c76-fb94aeecb5a4
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ru.nepulsed.org
-  client-fingerprint: ios
-  reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  network: tcp
-- name: Igareck Node 087 | 🌐 Anycast-IP | 🇫🇮 🇸🇪 [*CIDR]
-  type: vless
-  server: ru.nepulsed.org
-  port: 14443
-  uuid: faa5dfc2-5a94-43ca-9c76-fb94aeecb5a4
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ru.nepulsed.org
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  network: tcp
-- name: Igareck Node 088 | 🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]
-  type: vless
-  server: 188.68.220.238
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: tea-notes.online
-  client-fingerprint: ios
-  reality-opts:
-    public-key: 7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do
-    short-id: 9b4763fb945788d6
-  network: tcp
-- name: Igareck Node 089 | 🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]
-  type: vless
-  server: 188.68.220.238
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: tea-notes.online
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do
-    short-id: 9b4763fb945788d6
-  network: tcp
-- name: Igareck Node 090 | 🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]
-  type: vless
-  server: 188.68.220.238
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: tea-notes.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do
-    short-id: 9b4763fb945788d6
-  network: tcp
-- name: Igareck Node 091 | 🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]
-  type: vless
-  server: 188.68.220.238
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: tea-notes.online
-  client-fingerprint: qq
-  reality-opts:
-    public-key: 7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do
-    short-id: 9b4763fb945788d6
-  network: tcp
-- name: Igareck Node 092 | 🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]
-  type: vless
-  server: 188.68.220.238
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: tea-notes.online
-  client-fingerprint: edge
-  reality-opts:
-    public-key: 7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do
-    short-id: 9b4763fb945788d6
-  network: tcp
-- name: Igareck Node 093 | 🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]
-  type: vless
-  server: 188.68.220.238
-  port: 443
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: tea-notes.online
-  client-fingerprint: safari
-  reality-opts:
-    public-key: 7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do
-    short-id: 9b4763fb945788d6
-  network: tcp
-- name: Igareck Node 094 | 🌐 Anycast-IP | 🇬🇧 🇺🇸 [*CIDR]
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
-  udp: true
-  tls: true
-  servername: trx.tools
-  alpn:
-  - http%2F1.1
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
-- name: Igareck Node 095 | 🌐 Anycast-IP | 🇬🇧 🇺🇸 [*CIDR]
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
-  udp: true
-  tls: true
-  servername: trx.tools
-  alpn:
-  - http%2F1.1
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
-- name: Igareck Node 096 | 🌐 Anycast-IP | 🇬🇧 🇺🇸 [*CIDR]
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
-  udp: true
-  tls: true
-  servername: trx.tools
-  alpn:
-  - http/1.1
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
-- name: Igareck Node 097 | 🌐 Anycast-IP | 🇬🇧 🇺🇸 [*CIDR]
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
-  udp: true
-  tls: true
-  servername: trx.tools
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
-- name: Igareck Node 098 | 🌐 Anycast-IP | 🇬🇧 🇺🇸 [*CIDR]
-  type: vless
-  server: trx.tools
-  port: 443
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
-  udp: true
-  tls: true
-  servername: trx.tools
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
-- name: Igareck Node 099 | 🌐 Anycast-IP | 🇬🇧 🇺🇸 [*CIDR]
-  type: vless
-  server: trx.tools
-  port: 443
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
-  udp: true
-  tls: true
-  servername: trx.tools
-  alpn:
-  - http/1.1
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
-- name: Igareck Node 100 | 🌐 Anycast-IP | 🇳🇱 [*CIDR]
-  type: vless
-  server: 188.225.45.104
-  port: 443
-  uuid: e1b04077-99c6-49cb-be4d-af8dc518bb8a
-  udp: true
-  tls: true
-  servername: fourth.x5-retailgroup.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 1xEBFFvAKiCO9ZkgqU7xpEzP9TV5ljP6qWr7BEVJARQ
-    short-id: aae1babb5e1a7264
-  network: grpc
-  grpc-opts:
-    grpc-service-name: x5
-- name: Igareck Node 101 | 🌐 Anycast-IP | 🇳🇱 🇵🇱 [*CIDR]
-  type: vless
-  server: 188.225.45.104
-  port: 443
-  uuid: e1b04077-99c6-49cb-be4d-af8dc518bb8a
-  udp: true
-  tls: true
-  servername: fourth.x5-retailgroup.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 1xEBFFvAKiCO9ZkgqU7xpEzP9TV5ljP6qWr7BEVJARQ
-    short-id: aae1babb5e1a7264
-  network: grpc
-  grpc-opts:
-    grpc-service-name: x5
-- name: Igareck Node 102 | 🇳🇱 The Netherlands [*CIDR]
-  type: hysteria2
-  server: 189.74.114.210
-  port: 54183
-  password: 7d1f6c9e-236d-487d-861f-d0cbbad102b8
-  udp: true
-  sni: volgastreamline.top
-  alpn:
-  - h3
-- name: Igareck Node 103 | 🇳🇱 The Netherlands [*CIDR]
-  type: hysteria2
-  server: 189.74.114.210
-  port: 54183
-  password: be54f849-d393-45c5-beaf-1da20e88ab54
-  udp: true
-  sni: volgastreamline.top
-  alpn:
-  - h3
-- name: Igareck Node 104 | 🇳🇱 The Netherlands [*CIDR]
+    path: /api/v2/nl-xhttp/
+    mode: auto
+- name: Igareck Node 051 | 🇳🇱 The Netherlands [*CIDR]
   type: trojan
   server: base2.enclave-cloud.com
   port: 8001
@@ -1584,6 +874,42 @@ proxies:
   udp: true
   sni: static.anmbl.com
   client-fingerprint: qq
+  network: tcp
+- name: Igareck Node 052 | 🇳🇱 The Netherlands | [*CIDR]
+  type: trojan
+  server: base2.enclave-cloud.com
+  port: 8001
+  password: cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5
+  udp: true
+  sni: static.anmbl.com
+  client-fingerprint: android
+  network: tcp
+- name: Igareck Node 053 | 🇳🇱 The Netherlands | [*CIDR]
+  type: trojan
+  server: base2.enclave-cloud.com
+  port: 8001
+  password: cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5
+  udp: true
+  sni: static.anmbl.com
+  client-fingerprint: chrome
+  network: tcp
+- name: Igareck Node 054 | 🇳🇱 The Netherlands | [*CIDR]
+  type: trojan
+  server: base2.enclave-cloud.com
+  port: 8001
+  password: cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5
+  udp: true
+  sni: static.anmbl.com
+  client-fingerprint: firefox
+  network: tcp
+- name: Igareck Node 055 | 🇳🇱 The Netherlands | [*CIDR]
+  type: trojan
+  server: base2.enclave-cloud.com
+  port: 8001
+  password: cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5
+  udp: true
+  sni: static.anmbl.com
+  client-fingerprint: safari
   network: tcp
 proxy-groups:
 - name: Igareck Auto Select (Автоподключение)
