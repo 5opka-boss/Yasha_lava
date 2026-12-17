@@ -121,35 +121,7 @@ sniffer:
       - 443
       - 8443
 proxies:
-- name: Igareck Node 001 | .𖥔 ݁ ˖ִ🛸༄˖°. | [SNI-RU] platform-api.max.ru
-  type: vless
-  server: 213.165.39.134
-  port: 443
-  uuid: 6a251a93-8eee-43b5-92ed-ecadedcfd0a8
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: platform-api.max.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Gtz3xOdQdWSocdx4NNie6s-bsa9VDiG6thqanJ4h31s
-    short-id: 6f3332a09b0ab6d1
-  network: tcp
-- name: Igareck Node 002 | 🇳🇱 The Netherlands [SNI-RU] stats.vk-portal.net
-  type: vless
-  server: 216.203.21.116
-  port: 443
-  uuid: 974a70ac-360a-40c6-b785-f9c6481b6a3a
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: stats.vk-portal.net
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: QaEaprWFwx75gnmsjbDylPx7RuyqLwJPhUIgxYy5_mQ
-    short-id: 2b2e1c9e8b2ba18c
-  network: tcp
-- name: Igareck Node 003 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
+- name: Igareck Node 001 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
   type: vless
   server: 85.208.69.43
   port: 33055
@@ -165,7 +137,7 @@ proxies:
     path: /
     host: yandex.ru
     mode: auto
-- name: Igareck Node 004 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
+- name: Igareck Node 002 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
   type: vless
   server: 85.208.69.43
   port: 33055
@@ -182,7 +154,7 @@ proxies:
     path: /
     host: 85.208.69.43
     mode: auto
-- name: Igareck Node 005 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
+- name: Igareck Node 003 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
   type: vless
   server: 85.208.69.43
   port: 33055
@@ -199,7 +171,7 @@ proxies:
     path: /
     host: SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray
     mode: auto
-- name: Igareck Node 006 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
+- name: Igareck Node 004 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
   type: vless
   server: 85.208.69.43
   port: 33055
@@ -215,6 +187,36 @@ proxies:
   xhttp-opts:
     path: /
     host: yandex.ru
+    mode: auto
+- name: Igareck Node 005 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
+  type: vless
+  server: 85.208.69.43
+  port: 33055
+  uuid: ce8faf30-b1d6-4a53-95a0-8520dc609db3
+  udp: true
+  tls: true
+  servername: yandex.ru
+  reality-opts:
+    public-key: 1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo
+    short-id: '77'
+  network: xhttp
+  xhttp-opts:
+    mode: auto
+- name: Igareck Node 006 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
+  type: vless
+  server: 85.208.69.43
+  port: 33055
+  uuid: ce8faf30-b1d6-4a53-95a0-8520dc609db3
+  udp: true
+  tls: true
+  servername: yandex.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo
+    short-id: '77'
+  network: xhttp
+  xhttp-opts:
+    path: /
     mode: auto
 - name: Igareck Node 007 | 🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru
   type: vless
@@ -232,22 +234,27 @@ proxies:
     path: /
     host: SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray
     mode: auto
-- name: Igareck Node 008 | 🌐 Anycast-IP | 🇫🇷 [SNI-RU] yandex.ru
-  type: vless
-  server: 85.208.69.43
-  port: 33055
-  uuid: ce8faf30-b1d6-4a53-95a0-8520dc609db3
+- name: Igareck Node 008 | 🇳🇱 The Netherlands | 🌐 [SNI-RU] vk.com
+  type: hysteria2
+  server: 5.129.235.85
+  port: 443
+  password: gf1:gfhysteria2024
   udp: true
-  tls: true
-  servername: yandex.ru
+  sni: vk.com
+  alpn:
+  - h3
+  skip-cert-verify: true
+- name: Igareck Node 009 | 🌐 Anycast-IP | 🇳🇱 🇵🇱 [SNI-RU] login.vk.com
+  type: trojan
+  server: 95.85.229.250
+  port: 2084
+  password: kRrbNXdgMuBSF_S6fTTJ13kF8MH6BUgV
+  udp: true
+  sni: login.vk.com
   client-fingerprint: chrome
-  reality-opts:
-    public-key: 1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo
-    short-id: '77'
-  network: xhttp
-  xhttp-opts:
-    path: /
-    mode: auto
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-health-check
 proxy-groups:
 - name: Igareck Auto Select (Автоподключение)
   type: url-test
