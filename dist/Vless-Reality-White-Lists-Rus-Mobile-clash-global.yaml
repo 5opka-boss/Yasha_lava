@@ -123,112 +123,55 @@ sniffer:
 proxies:
 - name: Igareck Node 001 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
   type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  server: 188.225.27.132
+  port: 443
+  uuid: 47729307-45aa-44d8-bdca-5d5e061c54e9
   udp: true
   tls: true
-  servername: dl.google.com
-  client-fingerprint: safari
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
+  servername: 20hnkjdt90.usa2.vpndirect.net
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 002 | 🇧🇬 Bulgaria | [*CIDR] VK
+    grpc-service-name: v1.segment.Nr-Tn3ezckqTa8zH.ts
+- name: Igareck Node 002 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
   type: vless
-  server: 185.86.145.118
+  server: 188.225.27.132
   port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  uuid: 47729307-45aa-44d8-bdca-5d5e061c54e9
   udp: true
   tls: true
-  servername: dearsail.com
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 003 | 🇧🇬 Bulgaria | [*CIDR] VK
-  type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 004 | 🇧🇬 Bulgaria | [*CIDR] VK
-  type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 005 | 🇧🇬 Bulgaria | [*CIDR] VK
-  type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
+  servername: 20hnkjdt90.usa2.vpndirect.net
   client-fingerprint: edge
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 006 | 🇧🇬 Bulgaria | [*CIDR] VK
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v1.segment.Nr-Tn3ezckqTa8zH.ts
+- name: Igareck Node 003 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
   type: vless
-  server: 185.86.145.118
+  server: 188.225.27.132
   port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  uuid: 47729307-45aa-44d8-bdca-5d5e061c54e9
   udp: true
   tls: true
-  servername: dearsail.com
+  servername: 20hnkjdt90.usa2.vpndirect.net
   client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 007 | 🇧🇬 Bulgaria | [*CIDR] VK
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v1.segment.Nr-Tn3ezckqTa8zH.ts
+- name: Igareck Node 004 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
   type: vless
-  server: 185.86.145.118
+  server: 188.225.27.132
   port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  uuid: 47729307-45aa-44d8-bdca-5d5e061c54e9
   udp: true
   tls: true
-  servername: dearsail.com
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 008 | 🇧🇬 Bulgaria | [*CIDR] VK
+  servername: 20hnkjdt90.usa2.vpndirect.net
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v1.segment.Nr-Tn3ezckqTa8zH.ts
+- name: Igareck Node 005 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK
   type: vless
-  server: slimelk.com
+  server: 185.86.145.118
   port: 443
   uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
@@ -243,9 +186,9 @@ proxies:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 009 | 🇧🇬 Bulgaria | [*CIDR] VK
+- name: Igareck Node 006 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK
   type: vless
-  server: slimelk.com
+  server: 185.86.145.118
   port: 443
   uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
@@ -260,24 +203,7 @@ proxies:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 010 | 🇧🇬 Bulgaria | [*CIDR] VK
-  type: vless
-  server: slimelk.com
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 011 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+- name: Igareck Node 007 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 443
@@ -285,18 +211,85 @@ proxies:
   udp: true
   tls: true
   servername: dearsail.com
-  alpn:
-  - http/1.1
-  - h2
+  client-fingerprint: edge
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 008 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: safari
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 009 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 010 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 011 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
   client-fingerprint: ios
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 012 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+- name: Igareck Node 012 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK
   type: vless
   server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: safari
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 013 | 🇧🇬 Bulgaria | [*CIDR] VK
+  type: vless
+  server: slimelk.com
   port: 443
   uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
@@ -308,7 +301,72 @@ proxies:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 013 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+- name: Igareck Node 014 | 🇧🇬 Bulgaria | [*CIDR] VK
+  type: vless
+  server: slimelk.com
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: safari
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 015 | 🇧🇬 Bulgaria | [*CIDR] VK
+  type: vless
+  server: slimelk.com
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 016 | 🇧🇬 Bulgaria | [*CIDR] VK
+  type: vless
+  server: slimelk.com
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: qq
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 017 | 🇧🇬 Bulgaria | [*CIDR] VK
+  type: vless
+  server: slimelk.com
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: safari
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 018 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 443
@@ -316,13 +374,33 @@ proxies:
   udp: true
   tls: true
   servername: dearsail.com
-  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: qq
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 014 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+- name: Igareck Node 019 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: safari
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 020 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 443
@@ -336,63 +414,7 @@ proxies:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 015 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
-  type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 016 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
-  type: vless
-  server: slimelk.com
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: ios
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 017 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
-  type: vless
-  server: slimelk.com
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: qq
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 018 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
-  type: vless
-  server: slimelk.com
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: edge
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 019 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+- name: Igareck Node 021 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
   type: vless
   server: slimelk.com
   port: 443
@@ -401,37 +423,6 @@ proxies:
   tls: true
   servername: dearsail.com
   client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 020 | 🇧🇬 Bulgaria [*CIDR] VK
-  type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 021 | 🇧🇬 Bulgaria [*CIDR] VK
-  type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: ios
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
@@ -445,13 +436,41 @@ proxies:
   udp: true
   tls: true
   servername: dearsail.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
 - name: Igareck Node 023 | 🇧🇬 Bulgaria [*CIDR] VK
+  type: vless
+  server: slimelk.com
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 024 | 🇧🇬 Bulgaria [*CIDR] VK
+  type: vless
+  server: slimelk.com
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: qq
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 025 | 🇧🇬 Bulgaria [*CIDR] VK
   type: vless
   server: slimelk.com
   port: 443
@@ -468,328 +487,7 @@ proxies:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 024 | 🇨🇿 Czechia | [*CIDR]
-  type: vless
-  server: 189.74.118.10
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: api.kordivo.site
-  alpn:
-  - h2
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: Igareck Node 025 | 🇨🇿 Czechia | [*CIDR]
-  type: vless
-  server: 189.74.118.10
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: api.kordivo.site
-  alpn:
-  - h2
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: Igareck Node 026 | 🇨🇿 Czechia | [*CIDR]
-  type: vless
-  server: 189.74.118.10
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: api.kordivo.site
-  alpn:
-  - h2
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: Igareck Node 027 | 🇨🇿 Czechia | [*CIDR]
-  type: vless
-  server: 189.74.118.10
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: api.kordivo.site
-  alpn:
-  - h2
-  client-fingerprint: safari
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: Igareck Node 028 | 🇨🇿 Czechia | [*CIDR]
-  type: vless
-  server: 189.74.118.10
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: api.kordivo.site
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: Igareck Node 029 | 🇨🇿 Czechia | [*CIDR]
-  type: vless
-  server: 189.74.118.10
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: api.kordivo.site
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: Igareck Node 030 | 🇨🇿 Czechia | [*CIDR]
-  type: vless
-  server: 189.74.118.10
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: api.kordivo.site
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: Igareck Node 031 | 🇨🇿 Czechia | [*CIDR]
-  type: vless
-  server: 189.74.118.10
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: api.kordivo.site
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: Igareck Node 032 | 🇫🇷 France | [*CIDR]
-  type: vless
-  server: 189.74.117.35
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: apiv2.linavero.my
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 033 | 🇫🇷 France | [*CIDR]
-  type: vless
-  server: 189.74.117.35
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: apiv2.linavero.my
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 034 | 🇫🇷 France | [*CIDR]
-  type: vless
-  server: 189.74.117.35
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: apiv2.linavero.my
-  client-fingerprint: ios
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 035 | 🇫🇷 France | [*CIDR]
-  type: vless
-  server: 189.74.117.35
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: apiv2.linavero.my
-  client-fingerprint: safari
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 036 | 🇳🇴 Norway [*CIDR]
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 037 | 🇳🇴 Norway [*CIDR]
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: qq
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 038 | 🇳🇴 Norway [*CIDR]
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: safari
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 039 | 🇳🇴 Norway [*CIDR]
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 040 | 🇳🇴 Norway [*CIDR]
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: ios
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 041 | 🇳🇴 Norway [*CIDR]
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: qq
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 042 | 🇳🇴 Norway | [*CIDR]
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 043 | 🇵🇱 Poland | [*CIDR]
-  type: vless
-  server: 189.74.116.70
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: merivob2b.online
-  client-fingerprint: android
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 044 | 🇵🇱 Poland | [*CIDR]
-  type: vless
-  server: 189.74.116.70
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: merivob2b.online
-  client-fingerprint: edge
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 045 | 🇵🇱 Poland | [*CIDR]
-  type: vless
-  server: 189.74.116.70
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: merivob2b.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 046 | 🇵🇱 Poland | [*CIDR]
-  type: vless
-  server: 189.74.116.70
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: merivob2b.online
-  client-fingerprint: qq
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 047 | 🇳🇱 The Netherlands [*CIDR]
+- name: Igareck Node 026 | 🇳🇱 The Netherlands [*CIDR]
   type: vless
   server: 94.141.162.76
   port: 4443
@@ -798,12 +496,26 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: api-maps.yandex.ru
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE
     short-id: 3f645109a2aeec5c
   network: tcp
-- name: Igareck Node 048 | 🇳🇱 The Netherlands [*CIDR]
+- name: Igareck Node 027 | 🇳🇱 The Netherlands | [*CIDR]
+  type: vless
+  server: 94.141.162.76
+  port: 4443
+  uuid: 8182a5f5-f32c-47de-ac38-010e8681d7cb
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-maps.yandex.ru
+  client-fingerprint: ios
+  reality-opts:
+    public-key: uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE
+    short-id: 3f645109a2aeec5c
+  network: tcp
+- name: Igareck Node 028 | 🇳🇱 The Netherlands | [*CIDR]
   type: vless
   server: 94.141.162.76
   port: 4443
@@ -817,21 +529,7 @@ proxies:
     public-key: uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE
     short-id: 3f645109a2aeec5c
   network: tcp
-- name: Igareck Node 049 | 🇳🇱 The Netherlands | [*CIDR]
-  type: vless
-  server: 94.141.162.76
-  port: 4443
-  uuid: 8182a5f5-f32c-47de-ac38-010e8681d7cb
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: api-maps.yandex.ru
-  client-fingerprint: android
-  reality-opts:
-    public-key: uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE
-    short-id: 3f645109a2aeec5c
-  network: tcp
-- name: Igareck Node 050 | 🇳🇱 The Netherlands | [*CIDR]
+- name: Igareck Node 029 | 🇳🇱 The Netherlands | [*CIDR]
   type: vless
   server: 94.141.162.76
   port: 4443
@@ -845,223 +543,6 @@ proxies:
     public-key: uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE
     short-id: 3f645109a2aeec5c
   network: tcp
-- name: Igareck Node 051 | 🇳🇱 The Netherlands | [*CIDR]
-  type: vless
-  server: 189.74.114.114
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: portal.noordiva.space
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 052 | 🇳🇱 The Netherlands | [*CIDR]
-  type: vless
-  server: 189.74.114.114
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: portal.noordiva.space
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 053 | 🇳🇱 The Netherlands | [*CIDR]
-  type: vless
-  server: 189.74.114.114
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: portal.noordiva.space
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 054 | 🇳🇱 The Netherlands | [*CIDR]
-  type: vless
-  server: 189.74.114.114
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: portal.noordiva.space
-  client-fingerprint: safari
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 055 | 🇳🇱 The Netherlands | [*CIDR]
-  type: vless
-  server: 189.74.114.91
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: portal.noordiva.space
-  alpn:
-  - h2
-  client-fingerprint: android
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 056 | 🇳🇱 The Netherlands | [*CIDR]
-  type: vless
-  server: 189.74.114.91
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: portal.noordiva.space
-  alpn:
-  - h2
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 057 | 🇳🇱 The Netherlands | [*CIDR]
-  type: vless
-  server: 189.74.114.91
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: portal.noordiva.space
-  alpn:
-  - h2
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 058 | 🇳🇱 The Netherlands | [*CIDR]
-  type: vless
-  server: 189.74.114.91
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  tls: true
-  servername: portal.noordiva.space
-  alpn:
-  - h2
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: Igareck Node 059 | 🇺🇸 United States [*CIDR]
-  type: vless
-  server: usa2.vpndirect.net
-  port: 443
-  uuid: 47729307-45aa-44d8-bdca-5d5e061c54e9
-  udp: true
-  tls: true
-  servername: 20hnkjdt90.usa2.vpndirect.net
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v1.segment.Nr-Tn3ezckqTa8zH.ts
-- name: Igareck Node 060 | 🇺🇸 United States | [*CIDR]
-  type: vless
-  server: usa2.vpndirect.net
-  port: 443
-  uuid: 47729307-45aa-44d8-bdca-5d5e061c54e9
-  udp: true
-  tls: true
-  servername: 20hnkjdt90.usa2.vpndirect.net
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v1.segment.Nr-Tn3ezckqTa8zH.ts
-- name: Igareck Node 061 | 🇺🇸 United States | [*CIDR]
-  type: vless
-  server: usa2.vpndirect.net
-  port: 443
-  uuid: 47729307-45aa-44d8-bdca-5d5e061c54e9
-  udp: true
-  tls: true
-  servername: 20hnkjdt90.usa2.vpndirect.net
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v1.segment.Nr-Tn3ezckqTa8zH.ts
-- name: Igareck Node 062 | 🇺🇸 United States | [*CIDR]
-  type: vless
-  server: usa2.vpndirect.net
-  port: 443
-  uuid: 47729307-45aa-44d8-bdca-5d5e061c54e9
-  udp: true
-  tls: true
-  servername: 20hnkjdt90.usa2.vpndirect.net
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v1.segment.Nr-Tn3ezckqTa8zH.ts
-- name: Igareck Node 063 | 🇺🇸 United States | [*CIDR]
-  type: vless
-  server: 45.128.131.14
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: connect.orbiven.link
-  client-fingerprint: android
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 064 | 🇺🇸 United States | [*CIDR]
-  type: vless
-  server: 45.128.131.14
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: connect.orbiven.link
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 065 | 🇺🇸 United States | [*CIDR]
-  type: vless
-  server: 45.128.131.14
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: connect.orbiven.link
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 066 | 🇺🇸 United States | [*CIDR]
-  type: vless
-  server: 45.128.131.14
-  port: 443
-  uuid: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: connect.orbiven.link
-  client-fingerprint: safari
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- name: Igareck Node 067 | 🇳🇱 The Netherlands [*CIDR]
-  type: hysteria2
-  server: 189.74.114.211
-  port: 54183
-  password: 989c4c82-9c3b-46e3-8317-dfbdf35124df
-  udp: true
-  sni: volgawavegrid.top
-  alpn:
-  - h3
 proxy-groups:
 - name: Igareck Auto Select (Автоподключение)
   type: url-test
