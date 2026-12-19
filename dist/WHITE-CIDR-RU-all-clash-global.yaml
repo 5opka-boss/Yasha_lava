@@ -121,97 +121,240 @@ sniffer:
       - 443
       - 8443
 proxies:
-- name: Igareck Node 001 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
+- name: Igareck Node 001 | 🇧🇬 Bulgaria | [*CIDR] VK
   type: vless
-  server: 178.217.98.139
+  server: 185.86.145.118
   port: 443
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: dzen.ru
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
   client-fingerprint: chrome
-  reality-opts:
-    public-key: 1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0
-    short-id: 4aedd39bbafa2957
-  network: tcp
-- name: Igareck Node 002 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 002 | 🇧🇬 Bulgaria | [*CIDR] VK
   type: vless
-  server: 178.217.98.139
+  server: 185.86.145.118
   port: 443
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: dzen.ru
+  servername: dearsail.com
+  client-fingerprint: safari
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 003 | 🇧🇬 Bulgaria | [*CIDR] VK
+  type: vless
+  server: slimelk.com
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 004 | 🇧🇬 Bulgaria | [*CIDR] VK
+  type: vless
+  server: slimelk.com
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: edge
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 005 | 🇧🇬 Bulgaria | [*CIDR] VK
+  type: vless
+  server: slimelk.com
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 006 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http%2F1.1%2Ch2
+  client-fingerprint: edge
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 007 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http%2F1.1%2Ch2
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 008 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 009 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
   client-fingerprint: firefox
-  reality-opts:
-    public-key: 1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0
-    short-id: 4aedd39bbafa2957
-  network: tcp
-- name: Igareck Node 003 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 010 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
   type: vless
-  server: 178.217.98.139
+  server: 185.86.145.118
   port: 443
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: dzen.ru
+  servername: dearsail.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 011 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http%2F1.1%2Ch2
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 012 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  alpn:
+  - http%2F1.1%2Ch2
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 013 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 014 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 015 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: dearsail.com
   client-fingerprint: qq
-  reality-opts:
-    public-key: 1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0
-    short-id: 4aedd39bbafa2957
-  network: tcp
-- name: Igareck Node 004 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
-  type: vless
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
   network: xhttp
   xhttp-opts:
-    path: /
-    mode: packet-up
-- name: Igareck Node 005 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
-  type: vless
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: edge
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-  network: xhttp
-  xhttp-opts:
-    path: /
-    mode: packet-up
-- name: Igareck Node 006 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
-  type: vless
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  udp: true
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-  network: xhttp
-  xhttp-opts:
-    path: /
-    mode: packet-up
-- name: Igareck Node 007 | 🇧🇬 Bulgaria | [*CIDR] VK
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 016 | 🇧🇬 Bulgaria [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 443
@@ -222,13 +365,13 @@ proxies:
   alpn:
   - http/1.1
   - h2
-  client-fingerprint: firefox
+  client-fingerprint: edge
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 008 | 🇧🇬 Bulgaria | [*CIDR] VK
+- name: Igareck Node 017 | 🇧🇬 Bulgaria [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 443
@@ -236,72 +379,16 @@ proxies:
   udp: true
   tls: true
   servername: dearsail.com
+  alpn:
+  - http/1.1
+  - h2
   client-fingerprint: safari
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 009 | 🇧🇬 Bulgaria | [*CIDR] VK
-  type: vless
-  server: slimelk.com
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 010 | 🇧🇬 Bulgaria | [*CIDR] VK
-  type: vless
-  server: slimelk.com
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: ios
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 011 | 🇧🇬 Bulgaria | [*CIDR] VK
-  type: vless
-  server: slimelk.com
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 012 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
-  type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: edge
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 013 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+- name: Igareck Node 018 | 🇧🇬 Bulgaria [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 443
@@ -310,85 +397,6 @@ proxies:
   tls: true
   servername: dearsail.com
   client-fingerprint: edge
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 014 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
-  type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 015 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
-  type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 016 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
-  type: vless
-  server: slimelk.com
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 017 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
-  type: vless
-  server: slimelk.com
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: edge
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 018 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
-  type: vless
-  server: slimelk.com
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: ios
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
@@ -402,10 +410,7 @@ proxies:
   udp: true
   tls: true
   servername: dearsail.com
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: chrome
+  client-fingerprint: qq
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
@@ -413,7 +418,7 @@ proxies:
     mode: auto
 - name: Igareck Node 020 | 🇧🇬 Bulgaria [*CIDR] VK
   type: vless
-  server: 185.86.145.118
+  server: slimelk.com
   port: 443
   uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
@@ -422,55 +427,88 @@ proxies:
   alpn:
   - http/1.1
   - h2
-  client-fingerprint: ios
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 021 | 🇧🇬 Bulgaria [*CIDR] VK
-  type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
   client-fingerprint: qq
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 022 | 🇧🇬 Bulgaria [*CIDR] VK
+- name: Igareck Node 021 | 🇳🇴 Norway [*CIDR]
   type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
   udp: true
   tls: true
-  servername: dearsail.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 023 | 🇧🇬 Bulgaria [*CIDR] VK
-  type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: dearsail.com
+  servername: dl.google.com
   client-fingerprint: edge
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 024 | 🇳🇴 Norway [*CIDR]
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: Igareck Node 022 | 🇳🇴 Norway [*CIDR]
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: ios
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: Igareck Node 023 | 🇳🇴 Norway [*CIDR]
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: safari
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: Igareck Node 024 | 🇳🇴 Norway | [*CIDR]
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: Igareck Node 025 | 🇳🇴 Norway | [*CIDR]
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: qq
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: Igareck Node 026 | 🇳🇴 Norway | [*CIDR]
   type: vless
   server: 176.108.243.97
   port: 9881
@@ -485,7 +523,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-tunnel
-- name: Igareck Node 025 | 🇳🇴 Norway [*CIDR]
+- name: Igareck Node 027 | 🇳🇴 Norway | [*CIDR]
   type: vless
   server: 176.108.243.97
   port: 9881
@@ -500,7 +538,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-tunnel
-- name: Igareck Node 026 | 🇳🇴 Norway [*CIDR]
+- name: Igareck Node 028 | 🇳🇴 Norway | [*CIDR]
   type: vless
   server: 176.108.243.97
   port: 9881
@@ -508,37 +546,7 @@ proxies:
   udp: true
   tls: true
   servername: dl.google.com
-  client-fingerprint: edge
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 027 | 🇳🇴 Norway [*CIDR]
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: ios
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 028 | 🇳🇴 Norway [*CIDR]
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: safari
+  client-fingerprint: qq
   reality-opts:
     public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
     short-id: aabb
@@ -553,101 +561,41 @@ proxies:
   udp: true
   tls: true
   servername: dl.google.com
-  client-fingerprint: qq
+  client-fingerprint: safari
   reality-opts:
     public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
     short-id: aabb
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-tunnel
-- name: Igareck Node 030 | 🇳🇴 Norway | [*CIDR]
+- name: Igareck Node 030 | 🇳🇱 The Netherlands [*CIDR]
   type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  server: 66.90.96.20
+  port: 443
+  uuid: f00e12ff-78e6-4da6-8f4b-d07a47d67618
   udp: true
   tls: true
-  servername: dl.google.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 031 | 🇳🇴 Norway | [*CIDR]
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 032 | 🇳🇴 Norway | [*CIDR]
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: qq
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: Igareck Node 033 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 194.135.23.156
-  port: 3746
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: e4.vertexcdn.top
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig
-    short-id: fc8ad4c8bcdf2be7
-  network: tcp
-- name: Igareck Node 034 | 🇳🇱 The Netherlands [*CIDR]
-  type: vless
-  server: 194.135.23.156
-  port: 3746
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: e4.vertexcdn.top
-  client-fingerprint: qq
-  reality-opts:
-    public-key: B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig
-    short-id: fc8ad4c8bcdf2be7
-  network: tcp
-- name: Igareck Node 035 | 🇳🇱 The Netherlands | [*CIDR]
-  type: vless
-  server: 194.135.23.156
-  port: 3746
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: e4.vertexcdn.top
+  servername: f00e12ff.wezen.download
+  alpn:
+  - h2
   client-fingerprint: edge
-  reality-opts:
-    public-key: B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig
-    short-id: fc8ad4c8bcdf2be7
-  network: tcp
-- name: Igareck Node 036 | 🇳🇱 The Netherlands | 🌐 [*CIDR]
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: auto
+- name: Igareck Node 031 | 🇳🇱 The Netherlands [*CIDR]
+  type: vless
+  server: 66.90.96.20
+  port: 443
+  uuid: f00e12ff-78e6-4da6-8f4b-d07a47d67618
+  udp: true
+  tls: true
+  servername: f00e12ff.wezen.download
+  client-fingerprint: qq
+  network: xhttp
+  xhttp-opts:
+    mode: auto
+- name: Igareck Node 032 | 🇳🇱 The Netherlands | [*CIDR]
   type: vless
   server: 66.90.96.20
   port: 443
@@ -661,6 +609,60 @@ proxies:
   network: xhttp
   xhttp-opts:
     path: /
+    mode: auto
+- name: Igareck Node 033 | 🇳🇱 The Netherlands | [*CIDR]
+  type: vless
+  server: 66.90.96.20
+  port: 443
+  uuid: f00e12ff-78e6-4da6-8f4b-d07a47d67618
+  udp: true
+  tls: true
+  servername: f00e12ff.wezen.download
+  alpn:
+  - h2
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: auto
+- name: Igareck Node 034 | 🇳🇱 The Netherlands | [*CIDR]
+  type: vless
+  server: 66.90.96.20
+  port: 443
+  uuid: f00e12ff-78e6-4da6-8f4b-d07a47d67618
+  udp: true
+  tls: true
+  servername: f00e12ff.wezen.download
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    mode: auto
+- name: Igareck Node 035 | 🇳🇱 The Netherlands | 🌐 [*CIDR]
+  type: vless
+  server: 66.90.96.20
+  port: 443
+  uuid: f00e12ff-78e6-4da6-8f4b-d07a47d67618
+  udp: true
+  tls: true
+  servername: f00e12ff.wezen.download
+  alpn:
+  - h2
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: auto
+- name: Igareck Node 036 | 🇳🇱 The Netherlands | 🌐 [*CIDR]
+  type: vless
+  server: 66.90.96.20
+  port: 443
+  uuid: f00e12ff-78e6-4da6-8f4b-d07a47d67618
+  udp: true
+  tls: true
+  servername: f00e12ff.wezen.download
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
     mode: auto
 - name: Igareck Node 037 | 🇳🇱 The Netherlands | 🌐 [*CIDR]
   type: vless
@@ -670,233 +672,11 @@ proxies:
   udp: true
   tls: true
   servername: f00e12ff.wezen.download
-  alpn:
-  - h2
-  client-fingerprint: edge
-  network: xhttp
-  xhttp-opts:
-    path: /
-    mode: auto
-- name: Igareck Node 038 | 🇳🇱 The Netherlands | 🌐 [*CIDR]
-  type: vless
-  server: 66.90.96.20
-  port: 443
-  uuid: f00e12ff-78e6-4da6-8f4b-d07a47d67618
-  udp: true
-  tls: true
-  servername: f00e12ff.wezen.download
-  alpn:
-  - h2
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /
-    mode: auto
-- name: Igareck Node 039 | 🇳🇱 The Netherlands | 🌐 | [*CIDR]
-  type: vless
-  server: 66.90.96.20
-  port: 443
-  uuid: f00e12ff-78e6-4da6-8f4b-d07a47d67618
-  udp: true
-  tls: true
-  servername: f00e12ff.wezen.download
-  client-fingerprint: android
-  network: xhttp
-  xhttp-opts:
-    mode: auto
-- name: Igareck Node 040 | 🇳🇱 The Netherlands | 🌐 | [*CIDR]
-  type: vless
-  server: 66.90.96.20
-  port: 443
-  uuid: f00e12ff-78e6-4da6-8f4b-d07a47d67618
-  udp: true
-  tls: true
-  servername: f00e12ff.wezen.download
-  client-fingerprint: qq
-  network: xhttp
-  xhttp-opts:
-    mode: auto
-- name: Igareck Node 041 | 🇳🇱 The Netherlands | 🌐 | [*CIDR]
-  type: vless
-  server: 66.90.96.20
-  port: 443
-  uuid: f00e12ff-78e6-4da6-8f4b-d07a47d67618
-  udp: true
-  tls: true
-  servername: f00e12ff.wezen.download
   client-fingerprint: safari
   network: xhttp
   xhttp-opts:
     mode: auto
-- name: Igareck Node 042 | 🌐 Anycast-IP | 🇧🇩 🇩🇪 | [*CIDR]
-  type: vless
-  server: 213.171.26.214
-  port: 80
-  uuid: 2b13caf5-073d-4e98-8026-0c613ad6324e
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: de.drom-buy.help
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: edge
-  network: tcp
-- name: Igareck Node 043 | 🌐 Anycast-IP | 🇧🇩 🇩🇪 | [*CIDR]
-  type: vless
-  server: 213.171.26.214
-  port: 80
-  uuid: 2b13caf5-073d-4e98-8026-0c613ad6324e
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: de.drom-buy.help
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: qq
-  network: tcp
-- name: Igareck Node 044 | 🌐 Anycast-IP | 🇧🇩 🇩🇪 | [*CIDR]
-  type: vless
-  server: 213.171.26.214
-  port: 80
-  uuid: 2b13caf5-073d-4e98-8026-0c613ad6324e
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: de.drom-buy.help
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: safari
-  network: tcp
-- name: Igareck Node 045 | 🌐 Anycast-IP | 🇧🇩 🇩🇪 | [*CIDR]
-  type: vless
-  server: network.ezhiknet.work
-  port: 80
-  uuid: 2b13caf5-073d-4e98-8026-0c613ad6324e
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: de.drom-buy.help
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: edge
-  network: tcp
-- name: Igareck Node 046 | 🌐 Anycast-IP | 🇧🇩 🇩🇪 | [*CIDR]
-  type: vless
-  server: network.ezhiknet.work
-  port: 80
-  uuid: 2b13caf5-073d-4e98-8026-0c613ad6324e
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: de.drom-buy.help
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  network: tcp
-- name: Igareck Node 047 | 🌐 Anycast-IP | 🇧🇩 🇩🇪 | [*CIDR]
-  type: vless
-  server: network.ezhiknet.work
-  port: 80
-  uuid: 2b13caf5-073d-4e98-8026-0c613ad6324e
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: de.drom-buy.help
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: qq
-  network: tcp
-- name: Igareck Node 048 | 🇷🇺 Russia [*CIDR]
-  type: vless
-  server: az-ru.anti-zapret.com
-  port: 443
-  uuid: 9d4683bb-2bf0-449e-a1c5-6eb6ccf9e061
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ru.srv.anti-zapret.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY
-    short-id: cbb0a5c1dc905505
-  network: tcp
-- name: Igareck Node 049 | 🇷🇺 Russia | [*CIDR]
-  type: vless
-  server: az-ru.anti-zapret.com
-  port: 443
-  uuid: 9d4683bb-2bf0-449e-a1c5-6eb6ccf9e061
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ru.srv.anti-zapret.com
-  client-fingerprint: android
-  reality-opts:
-    public-key: 0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY
-    short-id: 58fbcddfaae3ade9
-  network: tcp
-- name: Igareck Node 050 | 🇷🇺 Russia | [*CIDR]
-  type: vless
-  server: az-ru.anti-zapret.com
-  port: 443
-  uuid: 9d4683bb-2bf0-449e-a1c5-6eb6ccf9e061
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ru.srv.anti-zapret.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY
-    short-id: 58fbcddfaae3ade9
-  network: tcp
-- name: Igareck Node 051 | 🇷🇺 Russia | [*CIDR]
-  type: vless
-  server: az-ru.anti-zapret.com
-  port: 443
-  uuid: 9d4683bb-2bf0-449e-a1c5-6eb6ccf9e061
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ru.srv.anti-zapret.com
-  client-fingerprint: ios
-  reality-opts:
-    public-key: 0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY
-    short-id: 58fbcddfaae3ade9
-  network: tcp
-- name: Igareck Node 052 | 🇷🇺 Russia | [*CIDR]
-  type: vless
-  server: az-ru.anti-zapret.com
-  port: 443
-  uuid: 9d4683bb-2bf0-449e-a1c5-6eb6ccf9e061
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ru.srv.anti-zapret.com
-  client-fingerprint: ios
-  reality-opts:
-    public-key: 0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY
-    short-id: cbb0a5c1dc905505
-  network: tcp
-- name: Igareck Node 053 | 🇷🇺 Russia | [*CIDR]
-  type: vless
-  server: az-ru.anti-zapret.com
-  port: 443
-  uuid: 9d4683bb-2bf0-449e-a1c5-6eb6ccf9e061
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ru.srv.anti-zapret.com
-  client-fingerprint: qq
-  reality-opts:
-    public-key: 0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY
-    short-id: cbb0a5c1dc905505
-  network: tcp
-- name: Igareck Node 054 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 038 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 2053
@@ -912,7 +692,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 055 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 039 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -924,7 +704,7 @@ proxies:
   network: ws
   ws-opts:
     path: /api/v2/events
-- name: Igareck Node 056 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 040 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -936,7 +716,7 @@ proxies:
   network: ws
   ws-opts:
     path: /api/v2/events
-- name: Igareck Node 057 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 041 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -948,7 +728,7 @@ proxies:
   network: ws
   ws-opts:
     path: /api/v2/events
-- name: Igareck Node 058 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 042 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -960,7 +740,7 @@ proxies:
   network: ws
   ws-opts:
     path: /api/v2/events
-- name: Igareck Node 059 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 043 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -972,7 +752,7 @@ proxies:
   network: ws
   ws-opts:
     path: /api/v2/events
-- name: Igareck Node 060 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 044 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -984,7 +764,7 @@ proxies:
   network: ws
   ws-opts:
     path: /api/v2/events
-- name: Igareck Node 061 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 045 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -1000,7 +780,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 062 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 046 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -1016,7 +796,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 063 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 047 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -1032,7 +812,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 064 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 048 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -1048,7 +828,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 065 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 049 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -1064,7 +844,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 066 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 050 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -1080,7 +860,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 067 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 051 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: smallyak.com
   port: 2053
@@ -1096,7 +876,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 068 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
+- name: Igareck Node 052 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 2053
@@ -1112,7 +892,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 069 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
+- name: Igareck Node 053 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 2053
@@ -1128,7 +908,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 070 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
+- name: Igareck Node 054 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 2053
@@ -1144,7 +924,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 071 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
+- name: Igareck Node 055 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 2053
@@ -1160,7 +940,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 072 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
+- name: Igareck Node 056 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 2053
@@ -1176,7 +956,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 073 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
+- name: Igareck Node 057 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
   type: vless
   server: 185.86.145.118
   port: 2053
@@ -1192,77 +972,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 074 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
-  type: vless
-  server: 185.105.91.243
-  port: 443
-  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
-  udp: true
-  tls: true
-  servername: byyzz.pages.dev
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /?proxyip=proxyip.oracle.cmliussss.net
-    headers:
-      Host: byyzz.pages.dev
-- name: Igareck Node 075 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
-  type: vless
-  server: 185.105.91.243
-  port: 443
-  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
-  udp: true
-  tls: true
-  servername: byyzz.pages.dev
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /?proxyip=proxyip.oracle.cmliussss.net
-    headers:
-      Host: byyzz.pages.dev
-- name: Igareck Node 076 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
-  type: vless
-  server: 185.105.91.243
-  port: 443
-  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
-  udp: true
-  tls: true
-  servername: byyzz.pages.dev
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /?proxyip=proxyip.oracle.cmliussss.net
-    headers:
-      Host: byyzz.pages.dev
-- name: Igareck Node 077 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
-  type: vless
-  server: 185.105.91.243
-  port: 443
-  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
-  udp: true
-  tls: true
-  servername: byyzz.pages.dev
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /?proxyip=proxyip.oracle.cmliussss.net
-    headers:
-      Host: byyzz.pages.dev
-- name: Igareck Node 078 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
-  type: vless
-  server: 185.105.91.243
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v9-eim.pages.dev
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v9-eim.pages.dev
-- name: Igareck Node 079 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
+- name: Igareck Node 058 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR]
   type: vless
   server: 185.105.91.243
   port: 443
@@ -1276,7 +986,7 @@ proxies:
     path: /
     headers:
       Host: v9-eim.pages.dev
-- name: Igareck Node 080 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
+- name: Igareck Node 059 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR]
   type: vless
   server: 185.105.91.243
   port: 443
@@ -1290,7 +1000,7 @@ proxies:
     path: /
     headers:
       Host: v9-eim.pages.dev
-- name: Igareck Node 081 | 🌐 Anycast-IP | 🇸🇪 🇺🇸 [*CIDR]
+- name: Igareck Node 060 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
   type: vless
   server: 185.105.91.243
   port: 443
@@ -1304,7 +1014,7 @@ proxies:
     path: /?proxyip=proxyip.oracle.cmliussss.net
     headers:
       Host: byyzz.pages.dev
-- name: Igareck Node 082 | 🌐 Anycast-IP | 🇸🇪 🇺🇸 [*CIDR]
+- name: Igareck Node 061 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
   type: vless
   server: 185.105.91.243
   port: 443
@@ -1318,15 +1028,62 @@ proxies:
     path: /?proxyip=proxyip.oracle.cmliussss.net
     headers:
       Host: byyzz.pages.dev
-- name: Igareck Node 083 | 🇱🇹 Lithuania [*CIDR] YA
-  type: hysteria2
-  server: 158.160.143.248
-  port: 7777
-  password: b332ac2f-9cf4-43ca-ad57-191c52b8ca5f
+- name: Igareck Node 062 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
   udp: true
-  sni: wl2.axiomahub.win
-  alpn:
-  - h3
+  tls: true
+  servername: byyzz.pages.dev
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+    headers:
+      Host: byyzz.pages.dev
+- name: Igareck Node 063 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  udp: true
+  tls: true
+  servername: byyzz.pages.dev
+  client-fingerprint: qq
+  network: ws
+  ws-opts:
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+    headers:
+      Host: byyzz.pages.dev
+- name: Igareck Node 064 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  servername: v9-eim.pages.dev
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v9-eim.pages.dev
+- name: Igareck Node 065 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 [*CIDR]
+  type: vless
+  server: 185.105.91.243
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  servername: v9-eim.pages.dev
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v9-eim.pages.dev
 proxy-groups:
 - name: Igareck Auto Select (Автоподключение)
   type: url-test
