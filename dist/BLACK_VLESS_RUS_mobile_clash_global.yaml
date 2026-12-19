@@ -124,175 +124,426 @@ sniffer:
       - 443
       - 8443
 proxies:
-- name: Igareck Node 001 | 🇨🇦 Canada， Toronto | [BL]
+- name: Igareck Node 001 | 🇦🇺 Australia， Sydney | [BL]
   type: vless
-  server: 172.66.44.133
+  server: 18.66.102.11
   port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
+  uuid: 33bee56c-5708-417d-8f4a-2c132601a033
   udp: true
   tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: web-tomcat.pages.dev
-- name: Igareck Node 002 | 🇨🇦 Canada， Toronto | [BL]
-  type: vless
-  server: 172.66.47.123
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  udp: true
-  tls: true
-  servername: web-tomcat.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: web-tomcat.pages.dev
-- name: Igareck Node 003 | 🌐 Anycast-IP | 🇨🇦 | [BL]
-  type: vless
-  server: www.speedtest.net
-  port: 443
-  uuid: d72527e1-0091-46ad-ba0b-e2197613ffed
-  udp: true
-  tls: true
-  servername: fetu-h75c.biso-8npjxp.workers.dev
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /stream/DEVCOP/e2197613ffed?ed=2048
-    headers:
-      Host: fetu-h75c.biso-8npjxp.workers.dev
-- name: Igareck Node 004 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
-  udp: true
-  tls: true
-  servername: k9-85j.pages.dev
+  servername: d1qgbph83a8fw2.cloudfront.net
   alpn:
   - http/1.1
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /1WWzkWgNslKTcceU?ed=2560
-    headers:
-      Host: k9-85j.pages.dev
-- name: Igareck Node 005 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
-  type: vless
-  server: k9-85j.pages.dev
-  port: 443
-  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
-  udp: true
-  tls: true
-  servername: k9-85j.pages.dev
-  client-fingerprint: random
-  network: ws
-  ws-opts:
     path: /
-- name: Igareck Node 006 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
+    headers:
+      Host: d1qgbph83a8fw2.cloudfront.net
+- name: Igareck Node 002 | 🇦🇺 Australia， Sydney | [BL]
   type: vless
-  server: 8.6.112.0
+  server: 18.66.102.11
   port: 443
-  uuid: 4f5deb9f-3354-45ec-8f55-b2c6b4cb149a
+  uuid: 33bee56c-5708-417d-8f4a-2c132601a033
   udp: true
   tls: true
-  servername: worker3.tixid15058.workers.dev
+  servername: d1qgbph83a8fw2.cloudfront.net
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: worker3.tixid15058.workers.dev
-- name: Igareck Node 007 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
+      Host: d1qgbph83a8fw2.cloudfront.net
+- name: Igareck Node 003 | 🇩🇪 Germany | 🌐 | [BL]
+  type: vless
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  port: 443
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+- name: Igareck Node 004 | 🇩🇪 Germany， Falkenstein | 🌐 | [BL]
+  type: vless
+  server: 162.159.152.118
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: Igareck Node 005 | 🇮🇹 Italy， Milan | [BL]
+  type: vless
+  server: 202.50.253.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- name: Igareck Node 006 | 🇮🇹 Italy， Milan | [BL]
+  type: vless
+  server: 202.50.253.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- name: Igareck Node 007 | 🇮🇹 Italy， Milan | [BL]
+  type: vless
+  server: 202.50.253.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- name: Igareck Node 008 | 🇸🇬 Singapore， Singapore | [BL]
+  type: vless
+  server: 55661dt.nl9.hopnode.icu
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: qq
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  network: tcp
+- name: Igareck Node 009 | 🇸🇬 Singapore， Singapore | [BL]
+  type: vless
+  server: 55661dt.nl9.hopnode.icu
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  network: tcp
+- name: Igareck Node 010 | 🇸🇬 Singapore， Singapore | [BL]
+  type: vless
+  server: ba59b8x.nl9.hopnode.icu
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  tls: true
+  servername: ba59b8x.nl9.hopnode.icu
+  client-fingerprint: qq
+  reality-opts:
+    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
+    short-id: 316b961d2852d759
+  network: xhttp
+  xhttp-opts:
+    path: /62dd00a41072
+- name: Igareck Node 011 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vless
+  server: 93.177.115.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- name: Igareck Node 012 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vless
+  server: 93.177.115.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- name: Igareck Node 013 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vless
+  server: 93.177.115.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- name: Igareck Node 014 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vless
+  server: 93.177.115.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- name: Igareck Node 015 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vless
+  server: 93.177.115.97
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- name: Igareck Node 016 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vless
+  server: 93.177.115.97
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- name: Igareck Node 017 | 🇹🇷 Turkey， Nilufer | [BL]
+  type: vless
+  server: 92.53.188.141
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
+  udp: true
+  tls: true
+  servername: kczb1ve1uaws.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/434c6579f1c8/loc-0
+    headers:
+      Host: kczb1ve1uaws.pages.dev
+- name: Igareck Node 018 | 🌐 Anycast-IP | 🇦🇷 🇨🇦 🇩🇪 🇮🇶 🇺🇸 | [BL]
+  type: vless
+  server: 172.67.177.146
+  port: 8443
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
+  udp: true
+  tls: true
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02f655f579eefp=unsafe
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: Igareck Node 019 | 🌐 Anycast-IP | 🇦🇷 🇨🇦 🇩🇪 🇺🇸 | [BL]
+  type: vless
+  server: 104.24.181.93
+  port: 8443
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
+  udp: true
+  tls: true
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02f655f579ee
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: Igareck Node 020 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
+  type: vless
+  server: 45.135.235.255
+  port: 443
+  uuid: 48cfe81c-3f0b-457f-b740-fbbfc6f679aa
+  udp: true
+  tls: true
+  servername: worker3.jegakey970.workers.dev
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.jegakey970.workers.dev
+- name: Igareck Node 021 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
   type: vless
   server: 154.197.64.252
   port: 443
-  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
+  uuid: be5fa620-fe55-4e34-87fb-c6b50c0b90c9
   udp: true
   tls: true
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: worker3.hemip3575.workers.dev
-- name: Igareck Node 008 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
+      Host: worker3.fosexej7666.workers.dev
+- name: Igareck Node 022 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇮🇪 🇮🇶 | [BL]
+  type: vless
+  server: 104.24.181.93
+  port: 8443
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
+  udp: true
+  tls: true
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02f655f579ee
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: Igareck Node 023 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇮🇪 🇮🇶 | [BL]
+  type: vless
+  server: 172.67.177.146
+  port: 8443
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
+  udp: true
+  tls: true
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02f655f579ee
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: Igareck Node 024 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇮🇶 | [BL]
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
+  udp: true
+  tls: true
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02f655f579ee
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: Igareck Node 025 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇺🇸 | [BL]
+  type: vless
+  server: 104.24.181.93
+  port: 8443
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
+  udp: true
+  tls: true
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02f655f579eefp=unsafe
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: Igareck Node 026 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇺🇸 | [BL]
+  type: vless
+  server: 172.67.177.146
+  port: 8443
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
+  udp: true
+  tls: true
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02f655f579ee
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: Igareck Node 027 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
   type: vless
   server: 46.202.30.193
   port: 443
   uuid: 536b3bb6-5c30-4db6-9036-eda873c01767
   udp: true
   tls: true
-  client-fingerprint: firefox
+  servername: worker3.tacemor185.workers.dev
+  client-fingerprint: edge
   network: ws
   ws-opts:
-    path: /
+    path: /PRqCczzbfWhvkKK6
     headers:
       Host: worker3.tacemor185.workers.dev
-- name: Igareck Node 009 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
+- name: Igareck Node 028 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
   type: vless
-  server: 154.197.64.252
+  server: 162.159.130.234
   port: 443
-  uuid: 6b9abde8-3909-4705-9408-a445af4143cc
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   udp: true
   tls: true
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.haleya4394.workers.dev
-- name: Igareck Node 010 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
-  type: vless
-  server: 172.66.44.124
-  port: 8443
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  udp: true
-  tls: true
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  alpn:
-  - http/1.1
-  client-fingerprint: randomized
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-- name: Igareck Node 011 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.79.242
-  port: 443
-  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
-  udp: true
-  tls: true
-  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
-  alpn:
-  - http/1.1
+  servername: v2n1.11676767.xyz
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /11290579a72cdb4e
+    path: /
     headers:
-      Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
-- name: Igareck Node 012 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
+      Host: v2n1.11676767.xyz
+- name: Igareck Node 029 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
   type: vless
-  server: 104.21.43.115
+  server: www.speedtest.net
   port: 443
-  uuid: ccaa9413-2163-466e-a915-29c215b0be0a
+  uuid: 85550ebf-fd43-42dd-9801-bda528fea2fc
   udp: true
   tls: true
-  servername: netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev
+  servername: wallweb5.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb5.pages.dev
+- name: Igareck Node 030 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+  type: vless
+  server: 104.27.0.1
+  port: 2096
+  uuid: b2853d19-fada-44dc-8d44-967d1af122e0
+  udp: true
+  tls: true
+  servername: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
   alpn:
   - http/1.1
   network: ws
   ws-opts:
-    path: /vl/77fpEQtFkK8EbA8c6?ed=2560
+    path: /eyJqdW5rIjoiWmFzVk5rd2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iXX0=
     headers:
-      Host: netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev
-- name: Igareck Node 013 | 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]
+      Host: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+- name: Igareck Node 031 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
   type: vless
   server: 172.67.68.132
   port: 2083
@@ -306,1670 +557,61 @@ proxies:
     path: /
     headers:
       Host: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
-- name: Igareck Node 014 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+- name: Igareck Node 032 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 🇸🇪 | [BL]
   type: vless
-  server: kclx.eu.org
+  server: 8.6.112.0
   port: 443
-  uuid: 0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b
+  uuid: 320d3e8e-59d7-4389-90cf-da4a9be248bf
   udp: true
   tls: true
-  servername: kclx.eu.org
-  network: ws
-  ws-opts:
-    path: /154.16.10.34-8080
-    headers:
-      Host: kclx.eu.org
-- name: Igareck Node 015 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.41.157
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  tls: true
-  servername: jghj-4yv.pages.dev
-  network: ws
-  ws-opts:
-    path: /novels/stars/star/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
-    headers:
-      Host: jghj-4yv.pages.dev
-- name: Igareck Node 016 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 162.159.158.225
-  port: 2083
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  tls: true
-  servername: jghj-4yv.pages.dev
-  network: ws
-  ws-opts:
-    path: /season/game/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
-    headers:
-      Host: jghj-4yv.pages.dev
-- name: Igareck Node 017 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: wangcai.cf.877774.xyz
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  udp: true
-  tls: true
-  servername: ex3r.qzz.io
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
-- name: Igareck Node 018 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.17.187.45
-  port: 443
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-  udp: true
-  tls: true
-  servername: io2.nnnr.me
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: io2.nnnr.me
-- name: Igareck Node 019 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.66.169.34
-  port: 443
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
-  udp: true
-  tls: true
-  servername: tn1r.eu.cc
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /id-pusat
-    headers:
-      Host: tn1r.eu.cc
-- name: Igareck Node 020 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: tn1r.eu.cc
-  port: 443
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
-  udp: true
-  tls: true
-  servername: tn1r.eu.cc
-  network: ws
-  ws-opts:
-    path: /id-pusat
-    headers:
-      Host: tn1r.eu.cc
-- name: Igareck Node 021 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.17.112.90
-  port: 2053
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vpn-1fj.pages.dev
-- name: Igareck Node 022 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.17.148.111
-  port: 2053
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-  udp: true
-  tls: true
-  servername: vpn-1fj.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vpn-1fj.pages.dev
-- name: Igareck Node 023 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.19.32.132
-  port: 8443
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vpn-1fj.pages.dev
-- name: Igareck Node 024 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 8.35.211.188
-  port: 8443
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-  udp: true
-  tls: true
-  servername: vpn-1fj.pages.dev
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vpn-1fj.pages.dev
-- name: Igareck Node 025 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 8.35.211.188
-  port: 8443
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-  udp: true
-  tls: true
-  servername: vpn-1fj.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: vpn-1fj.pages.dev
-- name: Igareck Node 026 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 8.35.211.188
-  port: 8443
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vpn-1fj.pages.dev
-- name: Igareck Node 027 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.96.9
-  port: 443
-  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
-  udp: true
-  tls: true
-  servername: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrjfp=chrome
-    headers:
-      Host: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
-- name: Igareck Node 028 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.221.221
-  port: 443
-  uuid: 2ea2719c-23e1-4cde-b192-c8652d55d9e5
-  udp: true
-  tls: true
-  servername: cfnode-11ivy8.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: cfnode-11ivy8.pages.dev
-- name: Igareck Node 029 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.19.219.230
-  port: 443
-  uuid: 2ea2719c-23e1-4cde-b192-c8652d55d9e5
-  udp: true
-  tls: true
-  servername: cfnode-11ivy8.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: cfnode-11ivy8.pages.dev
-- name: Igareck Node 030 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: cfnode-11ivy8.pages.dev
-  port: 443
-  uuid: 2ea2719c-23e1-4cde-b192-c8652d55d9e5
-  udp: true
-  tls: true
-  servername: cfnode-11ivy8.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cfnode-11ivy8.pages.dev
-- name: Igareck Node 031 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: cfnode-11ivy8.pages.dev
-  port: 443
-  uuid: 2ea2719c-23e1-4cde-b192-c8652d55d9e5
-  udp: true
-  tls: true
-  servername: cfnode-11ivy8.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-- name: Igareck Node 032 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.47.140
-  port: 2096
-  uuid: 341832cc-ba98-425b-8225-b3db621a0da3
-  udp: true
-  tls: true
-  servername: rainfall0705.cc.cd
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rainfall0705.cc.cd
-- name: Igareck Node 033 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.25.0.1
-  port: 2096
-  uuid: 341832cc-ba98-425b-8225-b3db621a0da3
-  udp: true
-  tls: true
-  servername: rainfall0705.cc.cd
-  network: ws
-  ws-opts:
-    path: /fp=chromesecurity=tls
-    headers:
-      Host: rainfall0705.cc.cd
-- name: Igareck Node 034 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.25.0.1
-  port: 2096
-  uuid: 341832cc-ba98-425b-8225-b3db621a0da3
-  udp: true
-  tls: true
-  servername: rainfall0705.cc.cd
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /fp=chromesecurity=tls
-    headers:
-      Host: rainfall0705.cc.cd
-- name: Igareck Node 035 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.20.5.134
-  port: 443
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-  udp: true
-  tls: true
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560
-    headers:
-      Host: 9t94roac1ew8n93sdrq.pages.dev
-- name: Igareck Node 036 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.26.13.54
-  port: 443
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-  udp: true
-  tls: true
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560
-    headers:
-      Host: 9t94roac1ew8n93sdrq.pages.dev
-- name: Igareck Node 037 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 27.50.49.242
-  port: 8443
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-  udp: true
-  tls: true
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxy-1cu.pages.dev
-- name: Igareck Node 038 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: proxy-34l.pages.dev
-  port: 2087
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-  udp: true
-  tls: true
-  servername: proxy-34l.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: proxy-34l.pages.dev
-- name: Igareck Node 039 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.21.74.214
-  port: 2096
-  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
-  udp: true
-  tls: true
-  servername: levikoconfig.levikogjgfdd.ir
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: levikoconfig.levikogjgfdd.ir
-- name: Igareck Node 040 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.97.6
-  port: 2053
-  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
-  udp: true
-  tls: true
-  servername: levikoconfig.levikogjgfdd.ir
   client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: levikoconfig.levikogjgfdd.ir
-- name: Igareck Node 041 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+      Host: worker3.gogimi1942.workers.dev
+- name: Igareck Node 033 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 🇺🇸 | [BL]
   type: vless
-  server: 188.114.97.6
-  port: 2053
-  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
-  udp: true
-  tls: true
-  servername: levikoconfig.levikogjgfdd.ir
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: levikoconfig.levikogjgfdd.ir
-- name: Igareck Node 042 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.97.6
-  port: 2096
-  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
-  udp: true
-  tls: true
-  servername: levikoconfig.levikogjgfdd.ir
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: levikoconfig.levikogjgfdd.ir
-- name: Igareck Node 043 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.27.110.37
+  server: 45.131.5.138
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
   udp: true
   tls: true
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  servername: kczb1ve1uaws.pages.dev
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /api/ws
+    path: /stream/PANEL_ZEUS/434c6579f1c8
     headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
-- name: Igareck Node 044 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+      Host: kczb1ve1uaws.pages.dev
+- name: Igareck Node 034 | 🌐 Anycast-IP | 🇩🇪 🇮🇪 🇮🇶 | [BL]
   type: vless
-  server: 104.27.124.133
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  server: 104.24.181.93
+  port: 8443
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
   udp: true
   tls: true
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /api/ws
-    headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
-- name: Igareck Node 045 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: aslanbilit.ir
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
-  udp: true
-  tls: true
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
-  network: ws
-  ws-opts:
-    path: /api/wsfp=chrome
-    headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
-- name: Igareck Node 046 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 103.116.7.10
-  port: 2053
-  uuid: 50414e45-4c5f-5a45-5553-9c45f3fee7fb
-  udp: true
-  tls: true
-  servername: dzzxiyeku44s.mahdihonarvar5.workers.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/9c45f3fee7fb
-    headers:
-      Host: dzzxiyeku44s.mahdihonarvar5.workers.dev
-- name: Igareck Node 047 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.16.144.104
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: ahmad99hoseini.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ahmad99hoseini.pages.dev
-- name: Igareck Node 048 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.16.205.65
-  port: 2083
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: ahmad99hoseini.pages.dev
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ahmad99hoseini.pages.dev
-- name: Igareck Node 049 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.17.137.251
-  port: 2087
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ahmad99hoseini.pages.dev
-- name: Igareck Node 050 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.17.145.43
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-- name: Igareck Node 051 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.17.150.1
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-- name: Igareck Node 052 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.17.151.120
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-- name: Igareck Node 053 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.45.236
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: mohammadhoseini4532.pages.dev
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: mohammadhoseini4532.pages.dev
-- name: Igareck Node 054 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.45.236
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: mohammadhoseini4532.pages.dev
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
   client-fingerprint: safari
   network: ws
   ws-opts:
-    path: /
+    path: /stream/PANEL_ZEUS/02f655f579ee
     headers:
-      Host: mohammadhoseini4532.pages.dev
-- name: Igareck Node 055 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: Igareck Node 035 | 🌐 Anycast-IP | 🇩🇪 🇮🇪 🇮🇶 🇺🇸 | [BL]
   type: vless
-  server: 104.18.47.161
-  port: 443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: ahmad99hoseini.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: ahmad99hoseini.pages.dev
-- name: Igareck Node 056 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.20.30.179
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: ahmad99hoseini.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ahmad99hoseini.pages.dev
-- name: Igareck Node 057 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.26.14.111
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-- name: Igareck Node 058 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.64.159.24
-  port: 2083
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: mohammadhoseini4532.pages.dev
-- name: Igareck Node 059 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.66.3.218
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: pilot4f8f.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: pilot4f8f.pages.dev
-- name: Igareck Node 060 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.67.251.210
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-- name: Igareck Node 061 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 8.39.125.207
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-- name: Igareck Node 062 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 8.39.125.64
-  port: 443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: ahmad99hoseini.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: ahmad99hoseini.pages.dev
-- name: Igareck Node 063 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 162.159.130.234
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: vp19.1145678.xyz
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vp19.1145678.xyz
-- name: Igareck Node 064 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.99.137
+  server: 104.24.181.93
   port: 8443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
   udp: true
   tls: true
-  servername: vp17.1145678.xyz
-  client-fingerprint: chrome
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
   network: ws
   ws-opts:
-    path: /
+    path: /stream/PANEL_ZEUS/02f655f579ee
     headers:
-      Host: vp17.1145678.xyz
-- name: Igareck Node 065 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: saas.sin.fan
-  port: 2053
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: vp11.1145678.xyz
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /videos/forum
-    headers:
-      Host: vp11.1145678.xyz
-- name: Igareck Node 066 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: saas.sin.fan
-  port: 2053
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: vp21.1145678.xyz
-  client-fingerprint: android
-  network: ws
-  ws-opts:
-    path: /items/downloads
-    headers:
-      Host: vp21.1145678.xyz
-- name: Igareck Node 067 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: saas.sin.fan
-  port: 2087
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: vp3.1145678.xyz
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /new/comics
-    headers:
-      Host: vp3.1145678.xyz
-- name: Igareck Node 068 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: saas.sin.fan
-  port: 2096
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: vp13.1145678.xyz
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /index/contentfp=chrome
-    headers:
-      Host: vp13.1145678.xyz
-- name: Igareck Node 069 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: saas.sin.fan
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: vp22.1145678.xyz
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /playlist
-    headers:
-      Host: vp22.1145678.xyz
-- name: Igareck Node 070 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: saas.sin.fan
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: vp5.1145678.xyz
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /servicefp=chrome
-    headers:
-      Host: vp5.1145678.xyz
-- name: Igareck Node 071 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: saas.sin.fan
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: v1n6.11676767.xyz
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /documents/document/ad
-    headers:
-      Host: v1n6.11676767.xyz
-- name: Igareck Node 072 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: saas.sin.fan
-  port: 8443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: vp17.1145678.xyz
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /class/tool
-    headers:
-      Host: vp17.1145678.xyz
-- name: Igareck Node 073 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: saas.sin.fan
-  port: 8443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: vp17.1145678.xyz
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /class/toolfp=chrome
-    headers:
-      Host: vp17.1145678.xyz
-- name: Igareck Node 074 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: saas.sin.fan
-  port: 8443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: vp17.1145678.xyz
-  network: ws
-  ws-opts:
-    path: /class/toolfp=chromefp=chrome
-    headers:
-      Host: vp17.1145678.xyz
-- name: Igareck Node 075 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.64.145.94
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  udp: true
-  tls: true
-  servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
-- name: Igareck Node 076 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.64.150.248
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  udp: true
-  tls: true
-  servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
-- name: Igareck Node 077 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.190.52
-  port: 443
-  uuid: 5f11c240-89df-494c-9c81-8b619023bb58
-  udp: true
-  tls: true
-  servername: 789156.xyz
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?ed=2048fp=chrome
-    headers:
-      Host: 789156.xyz
-- name: Igareck Node 078 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.97.3
-  port: 443
-  uuid: 72f10005-8849-4072-b081-db3258c1350f
-  udp: true
-  tls: true
-  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
-- name: Igareck Node 079 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.97.3
-  port: 443
-  uuid: 72f10005-8849-4072-b081-db3258c1350f
-  udp: true
-  tls: true
-  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
-- name: Igareck Node 080 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: www.speedtest.net
-  port: 443
-  uuid: 85550ebf-fd43-42dd-9801-bda528fea2fc
-  udp: true
-  tls: true
-  servername: wallweb5.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb5.pages.dev
-- name: Igareck Node 081 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
-  udp: true
-  tls: true
-  servername: pmpmppm.pages.dev
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: ?ed=2048
-    headers:
-      Host: pmpmppm.pages.dev
-- name: Igareck Node 082 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
-  udp: true
-  tls: true
-  servername: pmpmppm.pages.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2048fp=randomized
-    headers:
-      Host: pmpmppm.pages.dev
-- name: Igareck Node 083 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.19.49.158
-  port: 2096
-  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
-  udp: true
-  tls: true
-  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /article/pasargadco
-    headers:
-      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-- name: Igareck Node 084 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 45.135.235.255
-  port: 443
-  uuid: 93cc7931-1c48-4377-a341-6f28e7e58d64
-  udp: true
-  tls: true
-  servername: worker3.coxiy35895.workers.dev
-  network: ws
-  ws-opts:
-    path: /NxEvrDKOG7eWhZ20
-    headers:
-      Host: worker3.coxiy35895.workers.dev
-- name: Igareck Node 085 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.1.1
-  port: 2083
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
-  udp: true
-  tls: true
-  servername: vlsovip.1d.mom
-  alpn:
-  - http/1.1
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /socks5=888:888@hkip.1d.mom:1080
-    headers:
-      Host: vlsovip.1d.mom
-- name: Igareck Node 086 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.1.1
-  port: 2083
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
-  udp: true
-  tls: true
-  servername: vlsovip.1d.mom
-  alpn:
-  - http/1.1
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vlsovip.1d.mom
-- name: Igareck Node 087 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.35.86
-  port: 2083
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
-  udp: true
-  tls: true
-  servername: vlsovip.1d.mom
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /fp=unsafe
-    headers:
-      Host: vlsovip.1d.mom
-- name: Igareck Node 088 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.35.86
-  port: 2083
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
-  udp: true
-  tls: true
-  servername: vlsovip.1d.mom
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /fp=unsafefp=chrome
-    headers:
-      Host: vlsovip.1d.mom
-- name: Igareck Node 089 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.35.86
-  port: 2083
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
-  udp: true
-  tls: true
-  servername: vlsovip.1d.mom
-  network: ws
-  ws-opts:
-    path: /fp
-    headers:
-      Host: vlsovip.1d.mom
-- name: Igareck Node 090 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.67.74.90
-  port: 443
-  uuid: a4a951b9-901d-4db8-8a7d-6df82c4b5c23
-  udp: true
-  tls: true
-  servername: cvhpyn.pages.dev
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: cvhpyn.pages.dev
-- name: Igareck Node 091 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.67.79.160
-  port: 2087
-  uuid: a4a951b9-901d-4db8-8a7d-6df82c4b5c23
-  udp: true
-  tls: true
-  servername: cvhpyn.pages.dev
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: cvhpyn.pages.dev
-- name: Igareck Node 092 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: mybb.com
-  port: 443
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  udp: true
-  tls: true
-  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: rAyAn-007.nAsTaRaN.DpDnS.OrG
-- name: Igareck Node 093 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 190.93.244.166
-  port: 2096
-  uuid: b2853d19-fada-44dc-8d44-967d1af122e0
-  udp: true
-  tls: true
-  servername: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /eyJqdW5rIjoiWmFzVk5rd2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iXX0=
-    headers:
-      Host: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
-- name: Igareck Node 094 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  udp: true
-  tls: true
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  network: ws
-  ws-opts:
-    path: /9BozNyvQ8VdRvsYX
-    headers:
-      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-- name: Igareck Node 095 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.67.208.235
-  port: 2096
-  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
-  udp: true
-  tls: true
-  servername: courses.mftplus.qzz.io
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: courses.mftplus.qzz.io
-- name: Igareck Node 096 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 162.159.198.1
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v6-95o.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v6-95o.pages.dev
-- name: Igareck Node 097 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: www.shopify.com
-  port: 2083
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v2-eh2.pages.dev
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v2-eh2.pages.dev
-- name: Igareck Node 098 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: www.shopify.com
-  port: 2083
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v2-eh2.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v2-eh2.pages.dev
-- name: Igareck Node 099 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: www.shopify.com
-  port: 2083
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v2-eh2.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v2-eh2.pages.dev
-- name: Igareck Node 100 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: www.visa.com
-  port: 2083
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v4-77j.pages.dev
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: v4-77j.pages.dev
-- name: Igareck Node 101 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: www.visa.com
-  port: 2083
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v4-77j.pages.dev
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: v4-77j.pages.dev
-- name: Igareck Node 102 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: www.visa.com
-  port: 2083
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v4-77j.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: v4-77j.pages.dev
-- name: Igareck Node 103 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: www.vmware.com
-  port: 2087
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v7-e4v.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v7-e4v.pages.dev
-- name: Igareck Node 104 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: www.vmware.com
-  port: 2087
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v7-e4v.pages.dev
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v7-e4v.pages.dev
-- name: Igareck Node 105 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: www.vmware.com
-  port: 2087
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v7-e4v.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: v7-e4v.pages.dev
-- name: Igareck Node 106 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: www.vmware.com
-  port: 2087
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v7-e4v.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: v7-e4v.pages.dev
-- name: Igareck Node 107 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 27.50.48.13
-  port: 443
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  udp: true
-  tls: true
-  servername: vless2-8vx.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vless2-8vx.pages.dev
-- name: Igareck Node 108 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 27.50.48.6
-  port: 443
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  udp: true
-  tls: true
-  servername: vless2-8vx.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vless2-8vx.pages.dev
-- name: Igareck Node 109 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.67.141.182
-  port: 443
-  uuid: ce440dcf-e570-4a50-af37-bf588ee8a988
-  udp: true
-  tls: true
-  servername: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=unsafe
-    headers:
-      Host: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
-- name: Igareck Node 110 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.64.147.85
-  port: 443
-  uuid: e53eacb6-cd30-4964-a57c-febcb5151b98
-  udp: true
-  tls: true
-  servername: wallweb-4r0.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-4r0.pages.dev
-- name: Igareck Node 111 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.66.0.172
-  port: 443
-  uuid: e53eacb6-cd30-4964-a57c-febcb5151b98
-  udp: true
-  tls: true
-  servername: wallweb-4r0.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: wallweb-4r0.pages.dev
-- name: Igareck Node 112 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-  udp: true
-  tls: true
-  servername: ezaccess-project-f62c30.pages.dev
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: ezaccess-project-f62c30.pages.dev
-- name: Igareck Node 113 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.97.3
-  port: 443
-  uuid: e7727c1e-c5a7-4810-b31a-2eeb22f95d6d
-  udp: true
-  tls: true
-  servername: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.Dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: telegram+channel+:+@pandavpntc
-    headers:
-      Host: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.Dev
-- name: Igareck Node 114 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.97.3
-  port: 443
-  uuid: e7727c1e-c5a7-4810-b31a-2eeb22f95d6d
-  udp: true
-  tls: true
-  servername: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: 'telegram channel : @VPNine1'
-    headers:
-      Host: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
-- name: Igareck Node 115 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.97.3
-  port: 443
-  uuid: e7727c1e-c5a7-4810-b31a-2eeb22f95d6d
-  udp: true
-  tls: true
-  servername: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
-  network: ws
-  ws-opts:
-    path: /telegram+channel+:+@pandavpntc
-    headers:
-      Host: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
-- name: Igareck Node 116 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 188.114.97.3
-  port: 443
-  uuid: e7727c1e-c5a7-4810-b31a-2eeb22f95d6d
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
-- name: Igareck Node 117 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.17.236
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  udp: true
-  tls: true
-  servername: wallweb-4ez.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-4ez.pages.dev
-- name: Igareck Node 118 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.25.135
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  udp: true
-  tls: true
-  servername: wallweb-4ez.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-4ez.pages.dev
-- name: Igareck Node 119 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.18.25.135
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  udp: true
-  tls: true
-  servername: wallweb-4ez.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-4ez.pages.dev
-- name: Igareck Node 120 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.21.84.167
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  udp: true
-  tls: true
-  servername: wallweb-4ez.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-4ez.pages.dev
-- name: Igareck Node 121 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.67.195.79
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  udp: true
-  tls: true
-  servername: wallweb-4ez.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-4ez.pages.dev
-- name: Igareck Node 122 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.67.74.173
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  udp: true
-  tls: true
-  servername: wallweb-4ez.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-4ez.pages.dev
-- name: Igareck Node 123 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: cctvhikvision.center
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  udp: true
-  tls: true
-  servername: wallweb-4ez.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-4ez.pages.dev
-- name: Igareck Node 124 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 172.67.226.201
-  port: 443
-  uuid: fa8bf33c-5684-499d-a793-83cadaa213c5
-  udp: true
-  tls: true
-  servername: dkt9xnol9qmo.k67412042.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/NV_CORE/83cadaa213c5?ed
-    headers:
-      Host: dkt9xnol9qmo.k67412042.workers.dev
-- name: Igareck Node 125 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.17.3.81
-  port: 443
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  udp: true
-  tls: true
-  servername: nautica-cff.kloningstrife002.workers.dev
-  network: ws
-  ws-opts:
-    path: /138.2.89.238-43254
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-- name: Igareck Node 126 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.17.3.81
-  port: 443
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  udp: true
-  tls: true
-  servername: nautica-cff.kloningstrife002.workers.dev
-  network: ws
-  ws-opts:
-    path: /178.128.80.43-443
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-- name: Igareck Node 127 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 45.135.235.255
-  port: 443
-  uuid: fc8c97f4-2864-4ded-9c16-c0393c49831a
-  udp: true
-  tls: true
-  servername: worker3.hefil40378.workers.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /FVY1GD1e5FxKmN08
-    headers:
-      Host: worker3.hefil40378.workers.dev
-- name: Igareck Node 128 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 🇬🇧 | [BL]
-  type: vless
-  server: 104.21.93.170
-  port: 443
-  uuid: 5c9e3f77-5bde-4732-af3c-6a5d3ecee37a
-  udp: true
-  tls: true
-  servername: worker3.wewotes286.workers.dev
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.wewotes286.workers.dev
-- name: Igareck Node 129 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 🇯🇵 | [BL]
-  type: vless
-  server: 104.16.244.34
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
-  udp: true
-  tls: true
-  servername: cffq.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cffq.pages.dev
-- name: Igareck Node 130 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 🇺🇸 | [BL]
-  type: vless
-  server: 172.67.67.178
-  port: 443
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  udp: true
-  tls: true
-  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
-  network: ws
-  ws-opts:
-    path: fp=chrome
-    headers:
-      Host: rAyAn-007.nAsTaRaN.DpDnS.OrG
-- name: Igareck Node 131 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 🇺🇸 | [BL]
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: d4733e5a-5850-4523-942e-f28f82ebf4a9
-  udp: true
-  tls: true
-  servername: party-5cn.pages.dev
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: ?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560fp=chrome
-    headers:
-      Host: party-5cn.pages.dev
-- name: Igareck Node 132 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 | [BL]
-  type: vless
-  server: 172.66.129.65
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  tls: true
-  servername: jghj-4yv.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /documents/sort/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
-    headers:
-      Host: jghj-4yv.pages.dev
-- name: Igareck Node 133 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 | [BL]
-  type: vless
-  server: 172.66.129.65
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  tls: true
-  servername: jghj-4yv.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /documents/sort/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
-- name: Igareck Node 134 | 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 | [BL]
-  type: vless
-  server: 104.27.204.44
-  port: 443
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-  udp: true
-  tls: true
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560
-    headers:
-      Host: 9t94roac1ew8n93sdrq.pages.dev
-- name: Igareck Node 135 | 🇮🇹 Italy， Milan | [BL]
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: Igareck Node 036 | 🇮🇹 Italy， Milan | [BL]
   type: vmess
   server: 202.50.253.105
   port: 11371
@@ -1979,7 +621,17 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: Igareck Node 136 | 🇮🇹 Italy， Milan | [BL]
+- name: Igareck Node 037 | 🇮🇹 Italy， Milan | [BL]
+  type: vmess
+  server: 202.50.253.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 038 | 🇮🇹 Italy， Milan | [BL]
   type: vmess
   server: 202.50.253.132
   port: 11371
@@ -1989,7 +641,653 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: Igareck Node 137 | 🇺🇸 United States， Washington D.C. | [BL]
+- name: Igareck Node 039 | 🇮🇹 Italy， Milan | [BL]
+  type: vmess
+  server: 202.50.253.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 040 | 🇮🇹 Italy， Milan | [BL]
+  type: vmess
+  server: 202.50.253.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 041 | 🇮🇹 Italy， Milan | [BL]
+  type: vmess
+  server: 202.50.253.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 042 | 🇮🇹 Italy， Milan | [BL]
+  type: vmess
+  server: 202.50.253.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 043 | 🇮🇹 Italy， Milan | [BL]
+  type: vmess
+  server: 202.50.253.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 044 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 045 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 046 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 047 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 048 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 049 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 050 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 051 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 052 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 053 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 054 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 055 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 056 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 057 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 058 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 059 | 🇪🇸 Spain， Valencia (Quatre Carreres) | [BL]
+  type: vmess
+  server: 93.177.115.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 060 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 173.232.182.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 061 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 173.232.182.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 062 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 173.232.182.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 063 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 173.232.182.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 064 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 173.232.182.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 065 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 173.232.182.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 066 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 067 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 068 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.177
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 069 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.177
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 070 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.188
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 071 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.188
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 072 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 073 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.251
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 074 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.204
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 075 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.204
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 076 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.204
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 077 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.213
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 078 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 079 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 080 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 081 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 082 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 083 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 68.67.199.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 084 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 173.232.182.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: Igareck Node 085 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 173.232.182.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: Igareck Node 086 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 173.232.182.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: Igareck Node 087 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 173.232.182.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 088 | 🇺🇸 United States， Los Angeles | [BL]
+  type: vmess
+  server: 173.232.182.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: Igareck Node 089 | 🇺🇸 United States， Los Angeles | 🌐 | [BL]
+  type: vmess
+  server: 68.67.199.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 090 | 🇺🇸 United States， Los Angeles | 🌐 | [BL]
+  type: vmess
+  server: 68.67.199.251
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 091 | 🇺🇸 United States， Los Angeles | 🌐 | [BL]
+  type: vmess
+  server: 173.232.182.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 092 | 🇺🇸 United States， Newport Beach | [BL]
+  type: vmess
+  server: 157.254.251.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 093 | 🇺🇸 United States， Newport Beach | [BL]
+  type: vmess
+  server: 157.254.251.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 094 | 🇺🇸 United States， Newport Beach | [BL]
+  type: vmess
+  server: 157.254.251.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: firefox
+- name: Igareck Node 095 | 🇺🇸 United States， Newport Beach | [BL]
+  type: vmess
+  server: 157.254.251.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: Igareck Node 096 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 151.242.31.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 097 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 151.242.31.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 098 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 151.242.31.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 099 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 151.242.31.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 100 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 101 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 102 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 103 | 🇺🇸 United States， Washington D.C. | [BL]
   type: vmess
   server: 178.83.209.60
   port: 11371
@@ -1999,7 +1297,67 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: Igareck Node 138 | 🇺🇸 United States， Washington D.C. | [BL]
+- name: Igareck Node 104 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 105 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 106 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 107 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 108 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 109 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 110 | 🇺🇸 United States， Washington D.C. | [BL]
   type: vmess
   server: 178.83.209.51
   port: 11371
@@ -2009,160 +1367,93 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: Igareck Node 139 | 🇨🇦 Canada， Toronto | [BL]
-  type: trojan
-  server: 172.66.42.45
-  port: 2087
-  password: c08498df-c401-4371-b517-159ccd497137
+- name: Igareck Node 111 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  sni: vota-hp92.kabe-j644wz.workers.dev
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /stream/DEVCOP/159ccd497137/cf-direct?ed=2048
-    headers:
-      Host: vota-hp92.kabe-j644wz.workers.dev
-- name: Igareck Node 140 | 🇨🇦 Canada， Toronto | 🌐 | [BL]
-  type: trojan
-  server: 172.64.153.113
-  port: 2087
-  password: c08498df-c401-4371-b517-159ccd497137
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 112 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  sni: vota-hp92.kabe-j644wz.workers.dev
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /stream/DEVCOP/159ccd497137/cf-direct?ed=2048
-    headers:
-      Host: vota-hp92.kabe-j644wz.workers.dev
-- name: Igareck Node 141 | 🇨🇦 Canada， Toronto | 🌐 | [BL]
-  type: trojan
-  server: 188.114.99.135
-  port: 2096
-  password: c08498df-c401-4371-b517-159ccd497137
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 113 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  sni: vota-hp92.kabe-j644wz.workers.dev
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /stream/DEVCOP/159ccd497137/cf-direct?ed=2048
-    headers:
-      Host: vota-hp92.kabe-j644wz.workers.dev
-- name: Igareck Node 142 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: trojan
-  server: 104.16.244.135
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 114 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  sni: musetest.pages.dev
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 115 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: firefox
+- name: Igareck Node 116 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 151.242.31.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: musetest.pages.dev
-- name: Igareck Node 143 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: trojan
-  server: 104.17.157.15
+- name: Igareck Node 117 | 🇺🇸 United States， Washington D.C. | [BL]
+  type: vmess
+  server: 178.83.209.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Igareck Node 118 | 🌐 Anycast-IP | 🇺🇸 | [BL]
+  type: vmess
+  server: 104.27.0.1
   port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   udp: true
-  sni: musetest.pages.dev
-  client-fingerprint: chrome
+  tls: true
+  servername: vmess.lbw666.dpdns.org
   network: ws
   ws-opts:
-    path: /
+    path: /ws
     headers:
-      Host: musetest.pages.dev
-- name: Igareck Node 144 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: trojan
-  server: 104.18.41.217
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  sni: musetest.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: musetest.pages.dev
-- name: Igareck Node 145 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: trojan
-  server: 104.29.126.48
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  sni: musetest.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: musetest.pages.dev
-- name: Igareck Node 146 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: trojan
-  server: 172.64.153.133
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  sni: musetest.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: musetest.pages.dev
-- name: Igareck Node 147 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: trojan
-  server: 172.66.147.100
-  port: 443
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  udp: true
-  sni: musetest.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: musetest.pages.dev
-- name: Igareck Node 148 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: trojan
-  server: 185.158.133.107
-  port: 443
-  password: pH[]S[Bh:_:D6T4k
-  udp: true
-  sni: AZaDneT-692.PagEs.DEv
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /trsVu9Ualb1DOfGjpw
-- name: Igareck Node 149 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: trojan
-  server: 172.64.153.61
-  port: 8443
-  password: trojan
-  udp: true
-  sni: longwanghen.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: longwanghen.pages.dev
-- name: Igareck Node 150 | 🌐 Anycast-IP | 🇨🇦 🇫🇮 🇺🇸 | [BL]
-  type: trojan
-  server: 104.18.42.98
-  port: 443
-  password: xhl549341
-  udp: true
-  sni: tro.baiyi.cloudns.org
-  alpn:
-  - h3
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: tro.baiyi.cloudns.org
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: Igareck Auto Select (Автоподключение)
   type: url-test
